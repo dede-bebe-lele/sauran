@@ -1,0 +1,2302 @@
+{
+ "city_wall": {
+  "status": "excavated",
+  "source": "R04",
+  "page": "",
+  "name": {
+   "kk": "Қала қабырғасы",
+   "ru": "Городская стена",
+   "en": "City wall"
+  },
+  "material": {
+   "kk": "Шикі кірпіш пен пахса",
+   "ru": "Сырец и пахса",
+   "en": "Mud brick and rammed earth"
+  },
+  "size": {
+   "kk": "Стилобат 2–3 м; 3–6 м биіктікке дейін сақталған; ~2360 м",
+   "ru": "Стилобат 2–3 м; сохранилась на 3–6 м; ~2360 м",
+   "en": "Plinth 2–3 m; survives to 3–6 m; ~2,360 m long"
+  },
+  "what": {
+   "kk": "Қаланы қорғау",
+   "ru": "Оборона города",
+   "en": "Defence of the city"
+  }
+ },
+ "battlement": {
+  "status": "hypothesis",
+  "source": "AUTH",
+  "page": "",
+  "name": {
+   "kk": "Қабырға тістері",
+   "ru": "Зубцы стены",
+   "en": "Battlements"
+  },
+  "material": {
+   "kk": "Шикі кірпіш (болжам)",
+   "ru": "Сырец (гипотеза)",
+   "en": "Mud brick (hypothesis)"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Жоғарғы бөлігі сақталмаған; ұқсастық бойынша қойылған",
+   "ru": "Верх не сохранился; поставлены по аналогии",
+   "en": "The top does not survive; modelled by analogy"
+  }
+ },
+ "gate_corridor": {
+  "status": "excavated",
+  "source": "R05g",
+  "page": "",
+  "name": {
+   "kk": "Қақпа дәлізі",
+   "ru": "Коридор ворот",
+   "en": "Gate corridor"
+  },
+  "material": {
+   "kk": "Шикі кірпіш 40×20×8 см",
+   "ru": "Сырец 40×20×8 см",
+   "en": "Mud brick 40×20×8 cm"
+  },
+  "size": {
+   "kk": "20–25 × 5 м; 5,5–8 м сақталған",
+   "ru": "20–25 × 5 м; сохранность 5,5–8 м",
+   "en": "20–25 × 5 m; survives to 5.5–8 m"
+  },
+  "what": {
+   "kk": "Қалаға кіретін басты жол",
+   "ru": "Главный въезд в город",
+   "en": "The main entrance"
+  }
+ },
+ "gate_tower": {
+  "status": "excavated",
+  "source": "R05g",
+  "page": "",
+  "name": {
+   "kk": "Қақпа мұнарасы",
+   "ru": "Башня ворот",
+   "en": "Gate tower"
+  },
+  "material": {
+   "kk": "Шикі кірпіш",
+   "ru": "Сырец",
+   "en": "Mud brick"
+  },
+  "size": {
+   "kk": "Жоғарғы бөлігі сақталмаған",
+   "ru": "Верх не сохранился",
+   "en": "Top not preserved"
+  },
+  "what": {
+   "kk": "Қақпаны екі жағынан қорғаған",
+   "ru": "Защищала ворота с двух сторон",
+   "en": "Guarded the gate on both sides"
+  }
+ },
+ "door_wood": {
+  "status": "hypothesis",
+  "source": "R06g",
+  "page": "",
+  "name": {
+   "kk": "Ағаш есік",
+   "ru": "Деревянные створки",
+   "en": "Wooden leaves"
+  },
+  "material": {
+   "kk": "Ағаш (болжам)",
+   "ru": "Дерево (гипотеза)",
+   "en": "Timber (hypothesis)"
+  },
+  "size": {
+   "kk": "Табылғаны: күйген бөрене Ø25 см, ұзындығы 5,3 м",
+   "ru": "Найдено: обгоревшее бревно Ø25 см, длина 5,3 м",
+   "en": "Found: a burnt beam 25 cm across, 5.3 m long"
+  },
+  "what": {
+   "kk": "Есіктің өзі сақталмаған",
+   "ru": "Сами створки не сохранились",
+   "en": "The leaves themselves do not survive"
+  }
+ },
+ "minaret_base": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 110",
+  "name": {
+   "kk": "Мұнара негізі",
+   "ru": "Основание минарета",
+   "en": "Minaret base"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш 23–25×23–25×5–6 см, күлді ерітінді",
+   "ru": "Жжёный кирпич 23–25×23–25×5–6 см на растворе с золой",
+   "en": "Baked brick 23–25×23–25×5–6 cm on ash mortar"
+  },
+  "size": {
+   "kk": "Діңгек Ø3,3 м; іргетас 3,5×2,75 м, 3 м тереңдікте",
+   "ru": "Ствол Ø3,3 м; фундамент 3,5×2,75 м на глубине 3 м",
+   "en": "Shaft 3.3 m; foundation 3.5×2.75 m, 3 m deep"
+  },
+  "what": {
+   "kk": "Медресе порталының екі мұнарасы",
+   "ru": "Два минарета портала медресе",
+   "en": "The two minarets of the madrasa portal"
+  }
+ },
+ "minaret_shaft": {
+  "status": "text",
+  "source": "L1870",
+  "page": "с. 12–15",
+  "name": {
+   "kk": "Мұнара діңгегі",
+   "ru": "Ствол минарета",
+   "en": "Minaret shaft"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш, кашин белдеулер",
+   "ru": "Жжёный кирпич, изразцовые пояса",
+   "en": "Baked brick with tile bands"
+  },
+  "size": {
+   "kk": "~15 м (Лерх, 1867: «7 сажын»)",
+   "ru": "~15 м (Лерх, 1867: «7 саженей»)",
+   "en": "~15 m (Lerkh, 1867: '7 sazhen')"
+  },
+  "what": {
+   "kk": "1867 және 1878 жылдары құлаған",
+   "ru": "Рухнули в 1867 и 1878 гг.",
+   "en": "Collapsed in 1867 and 1878"
+  }
+ },
+ "portal": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 100, 111",
+  "name": {
+   "kk": "Портал (пештақ)",
+   "ru": "Портал (пештак)",
+   "en": "Portal (pishtaq)"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш, жылтыр кашин, ганч",
+   "ru": "Жжёный кирпич, глазурованные изразцы, ганч",
+   "en": "Baked brick, glazed tiles, ganch plaster"
+  },
+  "size": {
+   "kk": "Мешіт порталы 7,2 м; медресе есігі 1,9 м",
+   "ru": "Портал мечети 7,2 м; дверь медресе 1,9 м",
+   "en": "Mosque portal 7.2 m; madrasa door 1.9 m"
+  },
+  "what": {
+   "kk": "Басты кіреберіс; биіктігі мен өрнегі — болжам",
+   "ru": "Главный вход; высота и узор — гипотеза",
+   "en": "Main entrance; height and pattern are hypothetical"
+  }
+ },
+ "portal_khanaka": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 102–103, рис. 7",
+  "name": {
+   "kk": "Хана порталы",
+   "ru": "Портал ханаки",
+   "en": "Khanaqah portal"
+  },
+  "material": {
+   "kk": "Түрлі түсті кашин: көк, көгілдір, ақ, қоңыр, жасыл",
+   "ru": "Полихромные изразцы: синий, голубой, белый, коричневый, зелёный",
+   "en": "Polychrome tiles: blue, turquoise, white, brown, green"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Медресе порталымен бір осьте («қош»). Аласа портал, кең айванмен; түрлі түсті кашинмен қапталған (с. 103, рис. 7). Биіктігі — болжам.",
+   "ru": "На одной оси с порталом медресе («кош»). Невысокий портал с широким айваном, покрыт полихромными изразцами (с. 103, рис. 7). Высота — гипотеза.",
+   "en": "On one axis with the madrasa portal ('qosh'). A low portal with a wide aivan, faced with polychrome tiles (p. 103, fig. 7). Height is a hypothesis."
+  }
+ },
+ "mosque_dome_main": {
+  "status": "hypothesis",
+  "source": "S16",
+  "page": "с. 99, рис. 5",
+  "name": {
+   "kk": "Орталық күмбез",
+   "ru": "Центральный купол",
+   "en": "Central dome"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш (болжам)",
+   "ru": "Жжёный кирпич (гипотеза)",
+   "en": "Baked brick (hypothesis)"
+  },
+  "size": {
+   "kk": "Ø ~6 м",
+   "ru": "Ø ~6 м",
+   "en": "~6 m across"
+  },
+  "what": {
+   "kk": "Смагуловтың реконструкция нұсқасы",
+   "ru": "Вариант реконструкции Смагулова",
+   "en": "Smagulov's reconstruction variant"
+  }
+ },
+ "mosque_dome_small": {
+  "status": "hypothesis",
+  "source": "S16",
+  "page": "с. 99, рис. 5",
+  "name": {
+   "kk": "Кіші күмбез",
+   "ru": "Малый купол",
+   "en": "Small dome"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш (болжам)",
+   "ru": "Жжёный кирпич (гипотеза)",
+   "en": "Baked brick (hypothesis)"
+  },
+  "size": {
+   "kk": "Ø ~3 м",
+   "ru": "Ø ~3 м",
+   "en": "~3 m across"
+  },
+  "what": {
+   "kk": "Нефтер үстінде",
+   "ru": "Над нефами",
+   "en": "Over the naves"
+  }
+ },
+ "drum": {
+  "status": "text",
+  "source": "RZ",
+  "page": "",
+  "name": {
+   "kk": "Дабыл (барабан)",
+   "ru": "Барабан (дабыл)",
+   "en": "Drum (dabyl)"
+  },
+  "material": {
+   "kk": "Ағаш, тері",
+   "ru": "Дерево, кожа",
+   "en": "Wood, hide"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Рұзбихан даладағы ордада барабан мен литавр соғылғанын, керней тартылғанын жазады",
+   "ru": "Рузбихан пишет, что в степной ставке били в барабаны и литавры, трубили в трубы",
+   "en": "Ruzbihan writes that drums and kettledrums were beaten and trumpets blown in the steppe camp"
+  }
+ },
+ "mosque_walls": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 96–99",
+  "name": {
+   "kk": "Мешіт қабырғалары",
+   "ru": "Стены мечети",
+   "en": "Mosque walls"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш, алебастр ерітіндісі",
+   "ru": "Жжёный кирпич на алебастре",
+   "en": "Baked brick on gypsum mortar"
+  },
+  "size": {
+   "kk": "Қалыңдығы 1,4 м; 31×34 м",
+   "ru": "Толщина 1,4 м; 31×34 м",
+   "en": "1.4 m thick; 31×34 m"
+  },
+  "what": {
+   "kk": "Қазбамен ашылған",
+   "ru": "Вскрыты раскопками",
+   "en": "Exposed by excavation"
+  }
+ },
+ "khanaka_walls": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 102–103",
+  "name": {
+   "kk": "Хана қабырғалары",
+   "ru": "Стены ханаки",
+   "en": "Khanaqah walls"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш",
+   "ru": "Жжёный кирпич",
+   "en": "Baked brick"
+  },
+  "size": {
+   "kk": "Худжра қабырғалары 0,85–0,9 м",
+   "ru": "Стены худжр 0,85–0,9 м",
+   "en": "Cell walls 0.85–0.9 m"
+  },
+  "what": {
+   "kk": "Кемінде 18 худжра",
+   "ru": "Не менее 18 худжр",
+   "en": "At least 18 cells"
+  }
+ },
+ "madrasa_walls": {
+  "status": "excavated",
+  "source": "R06md",
+  "page": "",
+  "name": {
+   "kk": "Медресе қабырғалары",
+   "ru": "Стены медресе",
+   "en": "Madrasa walls"
+  },
+  "material": {
+   "kk": "3 қатар шикі кірпішке 1 қатар күйдірілген кірпіш",
+   "ru": "3 ряда сырца на 1 ряд жжёного кирпича",
+   "en": "3 courses of mud brick to 1 course of baked brick"
+  },
+  "size": {
+   "kk": "Қалыңдығы 1,55 м; ~30 бөлме, 16 худжра",
+   "ru": "Толщина 1,55 м; ~30 помещений, 16 худжр",
+   "en": "1.55 m thick; ~30 rooms, 16 cells"
+  },
+  "what": {
+   "kk": "Қабырғалар қазбамен ашылған (R06md). Құрылыстың аяқталған жылын қазба бермейді — ол жазба деректен белгілі (медресе карточкасын қара).",
+   "ru": "Стены вскрыты раскопками (R06md). Год завершения раскопки не дают — он известен из письменного источника (см. карточку медресе).",
+   "en": "The walls were uncovered by excavation (R06md). The dig does not give the completion year — it is known from a written source (see the madrasa card)."
+  }
+ },
+ "wall_height": {
+  "status": "hypothesis",
+  "source": "AUTH",
+  "page": "",
+  "name": {
+   "kk": "Қабырғаның жоғарғы бөлігі",
+   "ru": "Верх стен",
+   "en": "Upper walls"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "Бүгін: қала қабырғасы 3–6 м, қақпа дәлізі 5,5–8 м",
+   "ru": "Сегодня: стены города 3–6 м, коридор ворот 5,5–8 м",
+   "en": "Today: city walls 3–6 m, gate corridor 5.5–8 m"
+  },
+  "what": {
+   "kk": "Сақталған биіктіктен жоғарғының бәрі — болжам: бастапқы биіктік жарияланбаған (R04; B09; AS; R05g). Ойында төменгі бөлігі — жасыл, жоғарғысы — көк.",
+   "ru": "Всё выше сохранившейся высоты — гипотеза: исходная высота не опубликована (R04; B09; AS; R05g). В игре нижняя часть — зелёная, верхняя — синяя.",
+   "en": "Everything above the surviving height is a hypothesis: the original height is not published (R04; B09; AS; R05g). In the game the lower part is green, the upper blue."
+  }
+ },
+ "mosque_court": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 98–100",
+  "name": {
+   "kk": "Мешіт ауласы",
+   "ru": "Двор мечети",
+   "en": "Mosque courtyard"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "15,3×17,8 м; құдық (аузы 0,9 м)",
+   "ru": "15,3×17,8 м; колодец (устье 0,9 м)",
+   "en": "15.3×17.8 m; a well (0.9 m mouth)"
+  },
+  "what": {
+   "kk": "Айналасында аркалы галерея",
+   "ru": "Вокруг арочная галерея",
+   "en": "Surrounded by an arcaded gallery"
+  }
+ },
+ "khanaka_court": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 103",
+  "name": {
+   "kk": "Хана ауласы",
+   "ru": "Двор ханаки",
+   "en": "Khanaqah courtyard"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "11,5×14,8 м, 40–45 см төмен",
+   "ru": "11,5×14,8 м, ниже на 40–45 см",
+   "en": "11.5×14.8 m, 40–45 cm lower"
+  },
+  "what": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  }
+ },
+ "madrasa_court": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 111",
+  "name": {
+   "kk": "Медресе ауласы",
+   "ru": "Двор медресе",
+   "en": "Madrasa courtyard"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "11,7×8,5 м",
+   "ru": "11,7×8,5 м",
+   "en": "11.7×8.5 m"
+  },
+  "what": {
+   "kk": "Айуандар 5,4×5,4 м",
+   "ru": "Айваны 5,4×5,4 м",
+   "en": "Iwans 5.4×5.4 m"
+  }
+ },
+ "madrasa_stairs": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 111",
+  "name": {
+   "kk": "Медресе баспалдағы",
+   "ru": "Лестница медресе",
+   "en": "Madrasa stairs"
+  },
+  "material": {
+   "kk": "Тақта тас 45×45×7 см",
+   "ru": "Плиты 45×45×7 см",
+   "en": "Slabs 45×45×7 cm"
+  },
+  "size": {
+   "kk": "3,3×4,5 м; цоколь 1,2 м",
+   "ru": "3,3×4,5 м; цоколь 1,2 м",
+   "en": "3.3×4.5 m; plinth 1.2 m"
+  },
+  "what": {
+   "kk": "Көшеден медресеге көтерілу",
+   "ru": "Подъём с улицы в медресе",
+   "en": "Ascent from the street"
+  }
+ },
+ "house_wall": {
+  "status": "excavated",
+  "source": "R09p",
+  "page": "",
+  "name": {
+   "kk": "Үй қабырғасы",
+   "ru": "Стена дома",
+   "en": "House wall"
+  },
+  "material": {
+   "kk": "Шикі кірпіш 32×20×7 см, саз бен гипс сылақ",
+   "ru": "Сырец 32×20×7 см, обмазка глиной и гипсом",
+   "en": "Mud brick 32×20×7 cm, clay and gypsum plaster"
+  },
+  "size": {
+   "kk": "Бөлмелер 5,8×3,6 және 3,6×2,8 м; қабырға 0,8 м; бөлмелер өткелмен жалғасқан",
+   "ru": "Комнаты 5,8×3,6 и 3,6×2,8 м; стены 0,8 м; комнаты соединены проходом",
+   "en": "Rooms 5.8×3.6 and 3.6×2.8 m; walls 0.8 m; rooms joined by a passage"
+  },
+  "what": {
+   "kk": "4-қазба, XV–XVI ғғ. (R09p, 2009): сәкі, тандырлар Ø60 және 42 см. Аула жоспары, шатыр, терезе торлары, сатыбасқыш, есік жапқыштары және қабырғаның биіктігі — болжам (қабырғалар 20 см-ге дейін ғана сақталған).",
+   "ru": "Раскоп 4, XV–XVI вв. (R09p, 2009): суфа, тандыры Ø60 и 42 см. План двора, навес, решётки окон, лестница, створки дверей и высота стен — гипотеза (стены сохранились лишь на 20 см).",
+   "en": "Trench 4, 15th–16th c. (R09p, 2009): sufa, tandyrs Ø60 and 42 cm. The yard plan, awning, window lattices, ladder, door leaves and wall height are hypotheses (walls survive only 20 cm high)."
+  }
+ },
+ "house_roof": {
+  "status": "excavated",
+  "source": "R09p",
+  "page": "",
+  "name": {
+   "kk": "Үй төбесі",
+   "ru": "Кровля дома",
+   "en": "House roof"
+  },
+  "material": {
+   "kk": "Ағаш арқалық + қамыс; үстіндегі саз қабаты — болжам",
+   "ru": "Балки + камыш; глиняный слой сверху — гипотеза",
+   "en": "Beams + reeds; the clay layer on top is hypothetical"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Қазбада «қамыс шірінділері» табылған",
+   "ru": "В раскопе найден «камышовый тлен»",
+   "en": "'Reed decay' was found in the excavation"
+  }
+ },
+ "sufa": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 103–104",
+  "name": {
+   "kk": "Сәкі (суфа)",
+   "ru": "Суфа",
+   "en": "Sufa platform"
+  },
+  "material": {
+   "kk": "Балшық, ганч",
+   "ru": "Глина, ганч",
+   "en": "Clay, ganch"
+  },
+  "size": {
+   "kk": "20–40 см биік",
+   "ru": "Высота 20–40 см",
+   "en": "20–40 cm high"
+  },
+  "what": {
+   "kk": "Отыруға, ұйықтауға",
+   "ru": "Для сидения и сна",
+   "en": "For sitting and sleeping"
+  }
+ },
+ "tandyr": {
+  "status": "excavated",
+  "source": "R09p",
+  "page": "",
+  "name": {
+   "kk": "Тандыр",
+   "ru": "Тандыр",
+   "en": "Tandyr oven"
+  },
+  "material": {
+   "kk": "Күйдірілген балшық",
+   "ru": "Обожжённая глина",
+   "en": "Fired clay"
+  },
+  "size": {
+   "kk": "Ø60 және 42 см; мұржасы 95×15 см",
+   "ru": "Ø60 и 42 см; дымоход 95×15 см",
+   "en": "60 and 42 cm across; flue 95×15 cm"
+  },
+  "what": {
+   "kk": "Нан пісіру пеші",
+   "ru": "Печь для хлеба",
+   "en": "Bread oven"
+  }
+ },
+ "tashnau": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 103–104",
+  "name": {
+   "kk": "Ташнау",
+   "ru": "Ташнау",
+   "en": "Tashnau"
+  },
+  "material": {
+   "kk": "Кірпіш, тесігі бар тақта",
+   "ru": "Кирпич, плита с отверстием",
+   "en": "Brick, a slab with a drain hole"
+  },
+  "size": {
+   "kk": "105×105 см",
+   "ru": "105×105 см",
+   "en": "105×105 cm"
+  },
+  "what": {
+   "kk": "Жуынатын орын (су ағатын шұңқыр)",
+   "ru": "Место омовения (сливная яма)",
+   "en": "Washing spot (drain pit)"
+  }
+ },
+ "kariz_shaft": {
+  "status": "excavated",
+  "source": "SD08",
+  "page": "§4.2",
+  "name": {
+   "kk": "Кәріз құдығы",
+   "ru": "Колодец кяриза",
+   "en": "Karez well"
+  },
+  "material": {
+   "kk": "Балшық үйінді; 20%-ы кірпішпен қапталған",
+   "ru": "Земляной отвал; у 20% обкладка кирпичом",
+   "en": "Earth spoil ring; 20% lined with brick"
+  },
+  "size": {
+   "kk": "Аузы 0,8–1 м; үйінді Ø6 м; тереңдігі 3–4 м; аралығы ~15 м",
+   "ru": "Устье 0,8–1 м; отвал Ø6 м; глубина 3–4 м; шаг ~15 м",
+   "en": "Mouth 0.8–1 m; ring 6 m; 3–4 m deep; ~15 m apart"
+  },
+  "what": {
+   "kk": "Жер асты суын жинаған",
+   "ru": "Собирал подземные воды",
+   "en": "Collected groundwater"
+  }
+ },
+ "canal": {
+  "status": "excavated",
+  "source": "SD08",
+  "page": "§3–4",
+  "name": {
+   "kk": "Ашық арық",
+   "ru": "Открытый канал",
+   "en": "Open channel"
+  },
+  "material": {
+   "kk": "Жерден қазылған",
+   "ru": "Вырыт в грунте",
+   "en": "Dug in the ground"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Кәріз желілерінің жартысынан көбінің қасында",
+   "ru": "Сопровождает более половины линий кяриза",
+   "en": "Runs beside more than half of the karez lines"
+  }
+ },
+ "field": {
+  "status": "excavated",
+  "source": "SD08",
+  "page": "§5.1",
+  "name": {
+   "kk": "Егістік",
+   "ru": "Поле",
+   "en": "Field"
+  },
+  "material": {
+   "kk": "Биік жиектер, 5+5 жал",
+   "ru": "Высокие валы, 5+5 гряд",
+   "en": "High banks, 5+5 ridges"
+  },
+  "size": {
+   "kk": "~1 га",
+   "ru": "~1 га",
+   "en": "~1 ha"
+  },
+  "what": {
+   "kk": "Дақыл түрі Сауранда анықталмаған (Отырарда — бидай)",
+   "ru": "Культура для Саурана не установлена (в Отраре — пшеница)",
+   "en": "Crop not identified at Sauran (wheat at Otrar)"
+  }
+ },
+ "fireplace": {
+  "status": "excavated",
+  "source": "R09p",
+  "page": "",
+  "name": {
+   "kk": "Камин",
+   "ru": "Камин",
+   "en": "Fireplace"
+  },
+  "material": {
+   "kk": "Шикі кірпіш, гипс сәндігі",
+   "ru": "Сырец, гипсовый декор",
+   "en": "Mud brick, gypsum decoration"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Бөлмені жылыту; 4-қазбадағы үйде гипспен безендірілген камин табылған",
+   "ru": "Отопление комнаты; в доме раскопа 4 найден камин с гипсовым декором",
+   "en": "Heating the room; a fireplace with gypsum decoration was found in the house of excavation 4"
+  }
+ },
+ "house_floor": {
+  "status": "excavated",
+  "source": "R09p",
+  "page": "",
+  "name": {
+   "kk": "Еден",
+   "ru": "Пол",
+   "en": "Floor"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш",
+   "ru": "Жжёный кирпич",
+   "en": "Baked brick"
+  },
+  "size": {
+   "kk": "Кірпіш 27×26×7 см",
+   "ru": "Кирпич 27×26×7 см",
+   "en": "Brick 27×26×7 cm"
+  },
+  "what": {
+   "kk": "Бөлме едені; бөлмелер 5,8×3,6 және 3,6×2,8 м",
+   "ru": "Пол комнат; комнаты 5,8×3,6 и 3,6×2,8 м",
+   "en": "Room floor; rooms 5.8×3.6 and 3.6×2.8 m"
+  }
+ },
+ "h_post": {
+  "status": "hypothesis",
+  "source": "AK75",
+  "page": "с. 33–34",
+  "name": {
+   "kk": "Орталық бағана",
+   "ru": "Центральный столб",
+   "en": "Central post"
+  },
+  "material": {
+   "kk": "Ағаш",
+   "ru": "Дерево",
+   "en": "Timber"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Отырардағы үйлерде жалпақ төбе арқалық пен қамысқа және ортаңғы бағанаға тірелген — Сауранға аналогия ретінде алынды",
+   "ru": "В домах Отрара плоская кровля на балках и камыше с центральным столбом — взято как аналогия для Саурана",
+   "en": "In Otrar houses the flat roof rested on beams, reeds and a central post — used here as an analogy for Sauran"
+  }
+ },
+ "h_felt": {
+  "status": "hypothesis",
+  "source": "AUTH",
+  "page": "",
+  "name": {
+   "kk": "Киіз төсеніш, жастықтар",
+   "ru": "Войлочная подстилка, подушки",
+   "en": "Felt mat and cushions"
+  },
+  "material": {
+   "kk": "Киіз, мата",
+   "ru": "Войлок, ткань",
+   "en": "Felt, cloth"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Сәкі үстіне төселетін төсеніш — қазбада сақталмайды, сондықтан болжам",
+   "ru": "Подстилка на суфе — в раскопе не сохраняется, поэтому гипотеза",
+   "en": "A mat on the sufa — does not survive in excavation, so it is a hypothesis"
+  }
+ },
+ "sandal": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 103–104, 111–112",
+  "name": {
+   "kk": "Сандал",
+   "ru": "Сандал",
+   "en": "Sandal (heated table)"
+  },
+  "material": {
+   "kk": "Ағаш үстел, көрпе; астында шоқ салынатын шұңқыр",
+   "ru": "Деревянный столик, одеяло; под ним ямка для углей",
+   "en": "Low wooden table, quilt; a pit for embers below"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Қыста жылыну орны: шұңқырға шоқ салып, үстін көрпемен жабады. Хұжраларда сипатталған",
+   "ru": "Место обогрева зимой: в ямку кладут угли, сверху накрывают одеялом. Описан в худжрах",
+   "en": "Winter heating: embers in a pit, covered with a quilt. Described in the hujras"
+  }
+ },
+ "niche": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 103–104",
+  "name": {
+   "kk": "Қабырға тауашасы",
+   "ru": "Стенная ниша",
+   "en": "Wall niche"
+  },
+  "material": {
+   "kk": "Шикі кірпіш, сылақ",
+   "ru": "Сырец, штукатурка",
+   "en": "Mud brick, plaster"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Ыдыс пен шам қоятын орын — бөлмелерде тауашалар болған",
+   "ru": "Место для посуды и светильника — в помещениях были ниши",
+   "en": "A place for dishes and a lamp — rooms had niches"
+  }
+ },
+ "khum": {
+  "status": "excavated",
+  "source": "R04",
+  "page": "",
+  "name": {
+   "kk": "Хұм (үлкен құмыра)",
+   "ru": "Хум (большой сосуд)",
+   "en": "Khum (storage jar)"
+  },
+  "material": {
+   "kk": "Күйдірілген саз, сырсыз",
+   "ru": "Обожжённая глина, неполивной",
+   "en": "Fired clay, unglazed"
+  },
+  "size": {
+   "kk": "Тек сынықтары табылған — толық өлшемі белгісіз",
+   "ru": "Найдены только фрагменты — полный размер неизвестен",
+   "en": "Only fragments found — full size unknown"
+  },
+  "what": {
+   "kk": "Астық, су, май сақтайтын үлкен ыдыс. 2004 жылғы 1-қазбада сырсыз хұмдардың сынықтары табылған (R04). Ойындағы толық пішіні — болжам.",
+   "ru": "Большой сосуд для зерна, воды, масла. В раскопе 1 2004 г. найдены фрагменты неполивных хумов (R04). Целая форма в игре — гипотеза.",
+   "en": "A large jar for grain, water or oil. Fragments of unglazed khums were found in excavation 1 in 2004 (R04). The complete shape in the game is a hypothesis."
+  }
+ },
+ "bowl": {
+  "status": "excavated",
+  "source": "R06m",
+  "page": "",
+  "name": {
+   "kk": "Сырлы тостаған",
+   "ru": "Поливная чаша",
+   "en": "Glazed bowl"
+  },
+  "material": {
+   "kk": "Саз, сыр, бояулы өрнек",
+   "ru": "Глина, глазурь, роспись",
+   "en": "Clay, glaze, painted decoration"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Мешіттің оңтүстік-батыс бұрышындағы құмыра шеберханасының күл үйіндісінен табылған; шеберхананың негізгі өнімі — бояулы сырлы тостағандар (R06m; S16, с. 96, 100).",
+   "ru": "Найдена в зольнике гончарной мастерской у юго-западного угла мечети; основная продукция мастерской — расписные поливные чаши (R06m; S16, с. 96, 100).",
+   "en": "Found in the ash dump of the pottery workshop at the south-west corner of the mosque; the workshop mainly made painted glazed bowls (R06m; S16, pp. 96, 100)."
+  }
+ },
+ "hujra": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 103",
+  "name": {
+   "kk": "Хұжра (шәкірт бөлмесі)",
+   "ru": "Худжра (келья студента)",
+   "en": "Hujra (student cell)"
+  },
+  "material": {
+   "kk": "Шикі кірпіш, күйдірілген кірпіш еден",
+   "ru": "Сырец, пол из жжёного кирпича",
+   "en": "Mud brick, baked brick floor"
+  },
+  "size": {
+   "kk": "3,20 × 2,75 м; кіреберіс тауашасы 1,4–1,5 м",
+   "ru": "3,20 × 2,75 м; входная ниша 1,4–1,5 м",
+   "en": "3.20 × 2.75 m; entrance niche 1.4–1.5 m"
+  },
+  "what": {
+   "kk": "Шәкірттер тұрып, оқыған бөлме. Тауашаның екі жағында 0,4 м-ге дейін биік сәкілер",
+   "ru": "Комната, где жили и учились студенты. По сторонам входной ниши — суфы высотой до 0,4 м",
+   "en": "The room where students lived and studied. Sufas up to 0.4 m high on both sides of the entrance niche"
+  }
+ },
+ "hujra_vault": {
+  "status": "hypothesis",
+  "source": "S16",
+  "page": "с. 103",
+  "name": {
+   "kk": "Хұжра төбесі (күмбез/қойма)",
+   "ru": "Перекрытие худжры (купол/свод)",
+   "en": "Hujra roof (dome/vault)"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш",
+   "ru": "Жжёный кирпич",
+   "en": "Baked brick"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Зерттеуші: төбесі «күмбезді немесе қоймалы» болған — нақты пішіні белгісіз",
+   "ru": "Исследователь: перекрытие «купольное или сводчатое» — точная форма неизвестна",
+   "en": "The researcher says the roof was \"domed or vaulted\" — exact form unknown"
+  }
+ },
+ "student_things": {
+  "status": "hypothesis",
+  "source": "AUTH",
+  "page": "",
+  "name": {
+   "kk": "Шәкірттің заттары",
+   "ru": "Вещи студента",
+   "en": "Student belongings"
+  },
+  "material": {
+   "kk": "Киіз, ағаш рахле, қолжазба",
+   "ru": "Войлок, деревянная подставка (рахле), рукопись",
+   "en": "Felt, wooden book stand (rahle), manuscript"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Медреседе оқу кітаппен жүрді, бірақ бұл заттар қазбада сақталмаған — болжам",
+   "ru": "В медресе учились по книгам, но эти вещи в раскопе не сохранились — гипотеза",
+   "en": "Madrasa study used books, but these items did not survive — hypothesis"
+  }
+ },
+ "mihrab": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 98",
+  "name": {
+   "kk": "Михраб",
+   "ru": "Михраб",
+   "en": "Mihrab"
+  },
+  "material": {
+   "kk": "Кірпіш, сылақ",
+   "ru": "Кирпич, штукатурка",
+   "en": "Brick, plaster"
+  },
+  "size": {
+   "kk": "Тауаша 1,5 × 1,2 м",
+   "ru": "Ниша 1,5 × 1,2 м",
+   "en": "Niche 1.5 × 1.2 m"
+  },
+  "what": {
+   "kk": "Құбыла бағытын көрсететін тауаша (оңтүстік-батыс, ≈233°). Еденде ізі табылған",
+   "ru": "Ниша, указывающая направление киблы (ЮЗ, ≈233°). След найден на полу",
+   "en": "The niche showing the qibla direction (SW, ≈233°). Its trace was found on the floor"
+  }
+ },
+ "pillar": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 98–99",
+  "name": {
+   "kk": "Тірек бағана мен аркалар",
+   "ru": "Столбы-опоры и арки",
+   "en": "Piers and arches"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш",
+   "ru": "Жжёный кирпич",
+   "en": "Baked brick"
+  },
+  "size": {
+   "kk": "1,15 × 1,15 м; аралығы 2,75 м",
+   "ru": "1,15 × 1,15 м; пролёты 2,75 м",
+   "en": "1.15 × 1.15 m; spans 2.75 m"
+  },
+  "what": {
+   "kk": "Михраб бөлігі 5 неф × 2 қатар. Бағаналар жанынан арка сынықтары табылған. Көріністе масштаб 1:2",
+   "ru": "Михрабная часть — 5 нефов × 2 ряда. У столбов найдены фрагменты арок. В сцене масштаб 1:2",
+   "en": "The mihrab hall has 5 naves × 2 rows. Arch fragments were found by the piers. Shown at 1:2 scale"
+  }
+ },
+ "coins": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 96, рис. 4",
+  "name": {
+   "kk": "Еден астындағы қазына",
+   "ru": "Клад под полом",
+   "en": "Hoard under the floor"
+  },
+  "material": {
+   "kk": "Мыс теңгелер",
+   "ru": "Медные монеты",
+   "en": "Copper coins"
+  },
+  "size": {
+   "kk": "12 түйін",
+   "ru": "12 узелков",
+   "en": "12 bundles"
+  },
+  "what": {
+   "kk": "Мешіттің орталық күмбезді (михраб) залының шығыс бөлігінде, кірпіш еден астындағы шұңқырдан XVI ғ. мыс теңгелерінің 12 түйіні табылған (S16)",
+   "ru": "Под кирпичным полом в восточной части центрального купольного (михрабного) зала мечети найден клад: 12 узелков медных монет XVI в. (S16)",
+   "en": "A hoard of 12 bundles of 16th-century copper coins was found in a pit under the brick floor in the east part of the mosque's central domed (mihrab) hall (S16)"
+  }
+ },
+ "octagon_hall": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 104, рис. 8",
+  "name": {
+   "kk": "Сегіз қырлы күмбезді зал № 25",
+   "ru": "Восьмигранный купольный зал № 25",
+   "en": "Octagonal domed hall No. 25"
+  },
+  "material": {
+   "kk": "Шикі кірпіш, сылақ",
+   "ru": "Сырец, штукатурка",
+   "en": "Mud brick, plaster"
+  },
+  "size": {
+   "kk": "6,15 × 6,15 м, бұрыштары кесілген",
+   "ru": "6,15 × 6,15 м со срезанными углами",
+   "en": "6.15 × 6.15 m with cut corners"
+  },
+  "what": {
+   "kk": "Бұрыштағы аркалар «қарлығаш құйрығы» құрылымына тіреледі (күмбезге өту). Күмбездің өзі — болжам",
+   "ru": "Угловые арки опираются на конструкции «ласточкин хвост» (переход к куполу). Сам купол — гипотеза",
+   "en": "Corner arches rest on \"dovetail\" supports (transition to the dome). The dome itself is a hypothesis"
+  }
+ },
+ "inscription": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 106–107, рис. 12",
+  "name": {
+   "kk": "Сылақтағы жазу мен суреттер",
+   "ru": "Надпись и граффити на штукатурке",
+   "en": "Inscription and graffiti on plaster"
+  },
+  "material": {
+   "kk": "Сылақ",
+   "ru": "Штукатурка",
+   "en": "Plaster"
+  },
+  "size": {
+   "kk": "8 жол",
+   "ru": "8 строк",
+   "en": "8 lines"
+  },
+  "what": {
+   "kk": "№ 30 бөлмеде: 8 жол жазу, «810» күні (алдын ала оқу), суреттер — күмбезді портал, ағаш, атты адам. Мәтін көріністе шартты",
+   "ru": "Помещение № 30: 8 строк, дата «810» (предварительное чтение), рисунки — порталы купольных построек, «дерево», «всадник». Текст в сцене условный",
+   "en": "Room No. 30: 8 lines, date \"810\" (preliminary reading), drawings of domed portals, a \"tree\", a \"horseman\". The text in the scene is schematic"
+  }
+ },
+ "karkhana": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 102–109, рис. 11",
+  "name": {
+   "kk": "Қарахана (шеберхана)",
+   "ru": "Кархана (мастерская)",
+   "en": "Karkhana (workshop)"
+  },
+  "material": {
+   "kk": "Саз ошақтар, тигельдер",
+   "ru": "Глиняные очаги, тигли",
+   "en": "Clay hearths, crucibles"
+  },
+  "size": {
+   "kk": "9 ошақ; тигельдер Ø 6–7 см",
+   "ru": "9 очагов; тигли Ø 6–7 см",
+   "en": "9 hearths; crucibles 6–7 cm"
+  },
+  "what": {
+   "kk": "XVI ғ.: мыс, қола, темір балқытқан; былғары мен мүйіз өңдеген. Көрікті (ауа үрлегіш) — болжам",
+   "ru": "XVI в.: плавка меди, бронзы, железа; обработка кожи и рога. Мех для дутья — гипотеза",
+   "en": "16th c.: smelting copper, bronze, iron; leather and horn working. The bellows are a hypothesis"
+  }
+ },
+ "dombyra": {
+  "status": "hypothesis",
+  "source": "AUTH",
+  "page": "",
+  "name": {
+   "kk": "Домбыра",
+   "ru": "Домбра",
+   "en": "Dombyra"
+  },
+  "material": {
+   "kk": "Ағаш, ішек",
+   "ru": "Дерево, жильные струны",
+   "en": "Wood, gut strings"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Қазақтың ұлттық аспабы. XVI ғ. Сауран туралы тікелей дерек жоқ — сондықтан болжам. Рұзбихан «шаң мен удтың әуенін» еске алады",
+   "ru": "Национальный инструмент казахов. Прямых данных о нём для Саурана XVI в. нет — гипотеза. Рузбихан упоминает «мелодию чанга и уда»",
+   "en": "The Kazakh national instrument. No direct 16th-c. evidence for Sauran — hypothesis. Ruzbihan mentions \"the melody of the chang and ud\""
+  }
+ },
+ "kobyz": {
+  "status": "hypothesis",
+  "source": "AUTH",
+  "page": "",
+  "name": {
+   "kk": "Қобыз",
+   "ru": "Кобыз",
+   "en": "Kobyz"
+  },
+  "material": {
+   "kk": "Ағаш, тері, жылқы қылы",
+   "ru": "Дерево, кожа, конский волос",
+   "en": "Wood, hide, horsehair"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Ежелгі ысқышты аспап. XVI ғ. Сауранға тікелей дерек жоқ — болжам",
+   "ru": "Древний смычковый инструмент. Прямых данных для Саурана XVI в. нет — гипотеза",
+   "en": "An ancient bowed instrument. No direct 16th-c. evidence for Sauran — hypothesis"
+  }
+ },
+ "takhta": {
+  "status": "text",
+  "source": "RZ",
+  "page": "",
+  "name": {
+   "kk": "Тахта",
+   "ru": "Тахта",
+   "en": "Takhta (platform bed)"
+  },
+  "material": {
+   "kk": "Ағаш, сәндік",
+   "ru": "Дерево, украшения",
+   "en": "Wood, decoration"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Рұзбихан: қазақтар «сәнді тахталар» мен «ғажайып өрнекті түрлі түсті киіздер» жасаған",
+   "ru": "Рузбихан: казахи делали «тахты с украшениями» и «разноцветные войлоки с необычайными узорами»",
+   "en": "Ruzbihan: the Kazakhs made \"decorated takhtas\" and \"many-coloured felts with extraordinary patterns\""
+  }
+ },
+ "felt_pattern": {
+  "status": "text",
+  "source": "RZ",
+  "page": "",
+  "name": {
+   "kk": "Оюлы киіз",
+   "ru": "Узорный войлок",
+   "en": "Patterned felt"
+  },
+  "material": {
+   "kk": "Киіз",
+   "ru": "Войлок",
+   "en": "Felt"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Рұзбихан: «ғажайып өрнекті түрлі түсті киіздер». Өрнектің нақты түрі — болжам",
+   "ru": "Рузбихан: «разноцветные войлоки с необычайными узорами». Конкретный узор — гипотеза",
+   "en": "Ruzbihan: \"many-coloured felts with extraordinary patterns\". The exact pattern is a hypothesis"
+  }
+ },
+ "fur_coat": {
+  "status": "text",
+  "source": "RZ",
+  "page": "с. 94",
+  "name": {
+   "kk": "Бұлғын тон",
+   "ru": "Соболья шуба",
+   "en": "Sable fur coat"
+  },
+  "material": {
+   "kk": "Бұлғын, тиін терісі",
+   "ru": "Мех соболя, белки",
+   "en": "Sable, squirrel fur"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Рұзбихан қазақтардың «бұлғын, тиін және басқа тондарда» жүргенін жазады",
+   "ru": "Рузбихан пишет о казахах «в собольих, беличьих и других шубах»",
+   "en": "Ruzbihan describes Kazakhs \"in sable, squirrel and other fur coats\""
+  }
+ },
+ "asyk": {
+  "status": "excavated",
+  "source": "SH21m",
+  "page": "",
+  "name": {
+   "kk": "Асықтар",
+   "ru": "Асыки (альчики)",
+   "en": "Asyks (knucklebones)"
+  },
+  "material": {
+   "kk": "Қой асығы (астрагал)",
+   "ru": "Бараньи астрагалы",
+   "en": "Sheep astragali"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Қазбаларда қойдың көп асығы табылған (Арсланова 1969, Макароваға сілтеме). Асық ату ойыны — этнографиядан, болжам",
+   "ru": "В раскопках найдено много бараньих астрагалов (Арсланова 1969, по Макаровой). Игра в асыки — из этнографии, гипотеза",
+   "en": "Many sheep astragali were found in excavations (Arslanova 1969, via Makarova). The asyk game itself comes from ethnography — hypothesis"
+  }
+ },
+ "kazan": {
+  "status": "hypothesis",
+  "source": "M81",
+  "page": "",
+  "name": {
+   "kk": "Қазан мен ошақ",
+   "ru": "Казан и очаг",
+   "en": "Cauldron and hearth"
+  },
+  "material": {
+   "kk": "Шойын/мыс, тас",
+   "ru": "Чугун/медь, камень",
+   "en": "Iron/copper, stone"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Киіз үйдің ортасында ошақ (Мұқанов). Қазанның нақты түрі — болжам",
+   "ru": "В центре юрты — очаг (Муканов). Конкретный тип казана — гипотеза",
+   "en": "A hearth in the centre of the yurt (Mukanov). The exact cauldron type is a hypothesis"
+  }
+ },
+ "tree": {
+  "status": "text",
+  "source": "RZ",
+  "page": "с. 140",
+  "name": {
+   "kk": "Бақ ағашы",
+   "ru": "Садовое дерево",
+   "en": "Garden tree"
+  },
+  "material": {
+   "kk": "Ағаш (түрі белгісіз)",
+   "ru": "Дерево (вид не установлен)",
+   "en": "Tree (species unknown)"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Рұзбихан Сауранда «әр түрлі әдемі ағаштар» болғанын жазады, бірақ түрін атамайды. Сондықтан пішіні — болжам. Қала маңында ≈350 бақты қоныс болған (B09)",
+   "ru": "Рузбихан пишет, что в Сауране были «разного рода красивые деревья», но не называет вид. Поэтому форма — гипотеза. Вокруг города было ≈350 усадеб с садами (B09)",
+   "en": "Ruzbihan says Sauran had \"beautiful trees of various kinds\" but does not name them, so their form is a hypothesis. About 350 garden estates surrounded the city (B09)"
+  }
+ },
+ "tamarisk": {
+  "status": "text",
+  "source": "RZ",
+  "page": "с. 74–75",
+  "name": {
+   "kk": "Жыңғыл (тамариск)",
+   "ru": "Тамариск (джингил)",
+   "en": "Tamarisk"
+  },
+  "material": {
+   "kk": "Бұта",
+   "ru": "Кустарник",
+   "en": "Shrub"
+  },
+  "size": {
+   "kk": "Биікт. 2–4 м",
+   "ru": "Выс. 2–4 м",
+   "en": "H 2–4 m"
+  },
+  "what": {
+   "kk": "Рұзбихан: жыңғыл «жасыл өсімдіктер арасында қызыл алтындай»; ішінде құландар мен киіктер жүрген (с. 75)",
+   "ru": "Рузбихан: тамариск «как червонное золото среди зелёных растений»; в зарослях водились джейраны (с. 75)",
+   "en": "Ruzbihan: tamarisk \"like red gold among green plants\"; gazelles lived in the thickets (p. 75)"
+  }
+ },
+ "reeds": {
+  "status": "excavated",
+  "source": "SD08",
+  "page": "§2.1–2.2",
+  "name": {
+   "kk": "Қамыс",
+   "ru": "Камыш",
+   "en": "Reeds"
+  },
+  "material": {
+   "kk": "Қамыс",
+   "ru": "Тростник",
+   "en": "Reed"
+  },
+  "size": {
+   "kk": "Биікт. 1,5–3 м",
+   "ru": "Выс. 1,5–3 м",
+   "en": "H 1.5–3 m"
+  },
+  "what": {
+   "kk": "Маусымдық батпақтар маңында өседі. Үйлердің төбесі қамыстан болған — қазбада «қамыс шірінділері» табылған (R09p)",
+   "ru": "Растёт у сезонных болот. Кровли домов делали с камышом — в раскопе найден «камышовый тлен» (R09p)",
+   "en": "Grows by seasonal marshes. House roofs used reeds — \"reed decay\" was found in excavation (R09p)"
+  }
+ },
+ "marsh": {
+  "status": "excavated",
+  "source": "SD08",
+  "page": "§2.1–2.2",
+  "name": {
+   "kk": "Маусымдық батпақ",
+   "ru": "Сезонное болото",
+   "en": "Seasonal marsh"
+  },
+  "material": {
+   "kk": "Су, қамыс",
+   "ru": "Вода, камыш",
+   "en": "Water, reeds"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Сауран маңында көктемде су жиналып, маусымдық батпақтар пайда болған (Sala & Deom 2008). Бұл — өзен емес: Сырдария қаладан алыс",
+   "ru": "У Саурана весной собиралась вода и возникали сезонные болота (Sala & Deom 2008). Это не река: Сырдарья далеко от города",
+   "en": "Near Sauran water gathered in spring, forming seasonal marshes (Sala & Deom 2008). It is not a river: the Syr Darya is far from the city"
+  }
+ },
+ "steppe": {
+  "status": "text",
+  "source": "RZ",
+  "page": "с. 140",
+  "name": {
+   "kk": "Көктемгі дала",
+   "ru": "Весенняя степь",
+   "en": "Spring steppe"
+  },
+  "material": {
+   "kk": "Жас шөп, былтырғы құрғақ шөп",
+   "ru": "Молодая трава, прошлогодняя сухая",
+   "en": "Young grass, last year's dry grass"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Наурыз 1509: «ашық, тегіс дала», «жеңіл, сергек ауа» (Рұзбихан). Жусан мен сексеуілді әдейі қоспадық — дерек жоқ",
+   "ru": "Март 1509: «открытая, ровная степь», «светлый, бодрящий воздух» (Рузбихан). Полынь и саксаул нарочно не добавлены — данных нет",
+   "en": "March 1509: \"an open, level steppe\", \"light, bracing air\" (Ruzbihan). Wormwood and saxaul were left out on purpose — no evidence"
+  }
+ },
+ "moat": {
+  "status": "excavated",
+  "source": "B09",
+  "page": "",
+  "name": {
+   "kk": "Ор",
+   "ru": "Ров",
+   "en": "Moat"
+  },
+  "material": {
+   "kk": "Жер",
+   "ru": "Земля",
+   "en": "Earth"
+  },
+  "size": {
+   "kk": "Ені 15–20 м, тереңд. 3–5 м",
+   "ru": "Шир. 15–20 м, глуб. 3–5 м",
+   "en": "15–20 m wide, 3–5 m deep"
+  },
+  "what": {
+   "kk": "Рұзбихан (с. 140): қаланы «қазақтар өте алмайтын» терең ор қоршаған. Әуе суретінде батыс, оңтүстік жақтарда анық көрінеді (S16, 1-сурет)",
+   "ru": "Рузбихан (с. 140): город окружал ров, «не позволяющий казахам» пройти. На аэрофото хорошо виден по З и Ю сторонам (S16, рис. 1)",
+   "en": "Ruzbihan (p. 140): a moat that \"prevents the Kazakhs\" from passing surrounded the city. Clearly visible on the W and S sides in the aerial photo (S16, fig. 1)"
+  }
+ },
+ "bridge": {
+  "status": "excavated",
+  "source": "R06g",
+  "page": "",
+  "name": {
+   "kk": "Солтүстік қақпа көпірі",
+   "ru": "Мост Северных ворот",
+   "en": "North gate bridge"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш",
+   "ru": "Жжёный кирпич",
+   "en": "Baked brick"
+  },
+  "size": {
+   "kk": "Ені 3,85 м",
+   "ru": "Ширина 3,85 м",
+   "en": "3.85 m wide"
+  },
+  "what": {
+   "kk": "Ор үстіндегі көпір қазылып, қалпына келтірілген: П-тәрізді кірпіш қалау (тірек). Жақтаулары — болжам",
+   "ru": "Мост через ров раскопан и восстановлен: П-образная кирпичная кладка (устой). Бортики — гипотеза",
+   "en": "The bridge over the moat was excavated and restored: a U-shaped brick structure (abutment). The parapets are a hypothesis"
+  }
+ },
+ "sheep": {
+  "status": "excavated",
+  "source": "SH21",
+  "page": "",
+  "name": {
+   "kk": "Қой",
+   "ru": "Овцы",
+   "en": "Sheep"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "Шоқтығы ~0,85 м",
+   "ru": "В холке ~0,85 м",
+   "en": "~0.85 m at the withers"
+  },
+  "what": {
+   "kk": "Қала маңындағы сүйектердің көбі — қойдікі (қой > ірі қара > жылқы). Пішіні — стильдендірілген",
+   "ru": "Больше всего костей — овечьи (овцы > КРС > лошади). Облик стилизован",
+   "en": "Most bones found are sheep (sheep > cattle > horses). The look is stylised"
+  }
+ },
+ "horse": {
+  "status": "excavated",
+  "source": "SH21",
+  "page": "",
+  "name": {
+   "kk": "Жылқы",
+   "ru": "Лошадь",
+   "en": "Horse"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "Шоқтығы ~1,4 м",
+   "ru": "В холке ~1,4 м",
+   "en": "~1.4 m at the withers"
+  },
+  "what": {
+   "kk": "Жылқы сүйектері табылған; көшпелі қазақтардың басты байлығы (Рұзбихан). Пішіні — стильдендірілген",
+   "ru": "Кости лошадей найдены; главное богатство кочевников-казахов (Рузбихан). Облик стилизован",
+   "en": "Horse bones were found; the main wealth of the nomadic Kazakhs (Ruzbihan). The look is stylised"
+  }
+ },
+ "camel": {
+  "status": "excavated",
+  "source": "SH21",
+  "page": "",
+  "name": {
+   "kk": "Екі өркешті түйе",
+   "ru": "Двугорбый верблюд",
+   "en": "Bactrian camel"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Сүйектердің 2–3% — екі өркешті түйе (Отырар, Күлтөбе). Рұзбихан жүк артқан түйе керуендерін жазады (с. 84, 116–117)",
+   "ru": "2–3% костей — двугорбый верблюд (Отрар, Культобе). Рузбихан описывает караваны вьючных верблюдов (с. 84, 116–117)",
+   "en": "2–3% of bones are Bactrian camel (Otrar, Kultobe). Ruzbihan describes pack-camel caravans (pp. 84, 116–117)"
+  }
+ },
+ "ox": {
+  "status": "text",
+  "source": "V",
+  "page": "",
+  "name": {
+   "kk": "Өгіз (шығырда)",
+   "ru": "Бык (на чигире)",
+   "en": "Ox (at the chigir)"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Уасыфи: кәріз басында шығырларды өгіздер айналдырған (Sala & Deom 2008, 1-ескерту). Шығырдың дәл осы жерде, Сауран түбінде тұруы — болжам; пішіні стильдендірілген.",
+   "ru": "Васифи: у истока кяризов чигири вращали быки (цит. Sala & Deom 2008, прим. 1). Что чигирь стоял именно здесь, у Саурана, — гипотеза; облик стилизован.",
+   "en": "Vasifi: at the head of the karez, chigirs were turned by oxen (cited in Sala & Deom 2008, n. 1). That a chigir stood right here by Sauran is a hypothesis; the look is stylised."
+  }
+ },
+ "people": {
+  "status": "text",
+  "source": "P52",
+  "page": "",
+  "name": {
+   "kk": "Қала тұрғындары мен қазақтар",
+   "ru": "Горожане и казахи",
+   "en": "Townsfolk and Kazakhs"
+  },
+  "material": {
+   "kk": "Мата, тері, жүн",
+   "ru": "Ткань, кожа, мех",
+   "en": "Cloth, leather, fur"
+  },
+  "size": {
+   "kk": "Ер адамның бойы ~164–171 см (Ходжайов 1987)",
+   "ru": "Рост мужчин ~164–171 см (Ходжайов 1987)",
+   "en": "Men ~164–171 cm tall (Khodzhayov 1987)"
+  },
+  "what": {
+   "kk": "Қала тұрғыны: жама, үстінен фараджи, тақия үстінен ұшы салбыраған сәлде, етік; кедейде — тізеге дейінгі шапан (Пугаченкова 1952; Уасыфи). Қазақтар: бұлғын, тиін тон (Рұзбихан, с. 94); бас киімі — болжам. Әйелдер киімі бойынша дерек жинағымызда жоқ, сондықтан көрсетілмеген. Стиль — қуыршақ",
+   "ru": "Горожанин: джома, поверх — фараджи, чалма со свисающим концом поверх тюбетейки, сапоги; у бедняка — халат до колен (Пугаченкова 1952; Васифи). Казахи: шубы из соболя и белки (Рузбихан, с. 94); головной убор — гипотеза. Данных об одежде женщин в нашей подборке нет, поэтому они не показаны. Стиль — кукольный",
+   "en": "Townsman: jama with a faraji over it, a turban with a hanging end over a skullcap, boots; the poor wore a knee-length robe (Pugachenkova 1952; Vasifi). Kazakhs: sable and squirrel coats (Ruzbihan, p. 94); the hat is a hypothesis. Our sources have no data on women's dress, so women are not shown. Doll-like style"
+  }
+ },
+ "shops": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 103",
+  "name": {
+   "kk": "Хана қасбетіндегі дүкендер",
+   "ru": "Лавки в нишах ханаки",
+   "en": "Shops in the khanaka niches"
+  },
+  "material": {
+   "kk": "Кірпіш тауашалар; тауарлар — болжам",
+   "ru": "Кирпичные ниши; товары — гипотеза",
+   "en": "Brick niches; goods are a hypothesis"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Хананың көшеге қараған қасбетіндегі аркалы тауашаларда дүкендер болған (6–8 және 38–40 бөлмелер). Не сатқаны белгісіз: сырлы ыдыс пен мыс бұйымдар — қаладағы шеберханаларға қарап алынған болжам",
+   "ru": "В арочных нишах уличного фасада ханаки располагались лавки (помещения 6–8 и 38–40). Чем торговали — неизвестно: поливная посуда и медь — гипотеза по городским мастерским",
+   "en": "Shops occupied the arched niches of the khanaka street façade (rooms 6–8 and 38–40). What they sold is unknown: glazed ware and copper are a hypothesis based on the city workshops"
+  }
+ },
+ "well": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 100",
+  "name": {
+   "kk": "Мешіт ауласындағы құдық",
+   "ru": "Колодец во дворе мечети",
+   "en": "Well in the mosque courtyard"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш",
+   "ru": "Жжёный кирпич",
+   "en": "Baked brick"
+  },
+  "size": {
+   "kk": "Аузы Ø0,9 м",
+   "ru": "Устье Ø0,9 м",
+   "en": "Mouth 0.9 m"
+  },
+  "what": {
+   "kk": "Мешіт ауласында құдық табылған. Үстінде күмбезді шағын бөлме не баспалдақты алаң болуы мүмкін — екі нұсқа, сондықтан үсті болжам",
+   "ru": "Во дворе мечети найден колодец. Над ним могла быть маленькая купольная постройка или платформа со ступенями — два варианта, верх гипотеза",
+   "en": "A well was found in the mosque courtyard. Above it there may have been a small domed room or a stepped platform — two variants, so the top is a hypothesis"
+  }
+ },
+ "caravan": {
+  "status": "text",
+  "source": "RZ",
+  "page": "с. 84, 116–117",
+  "name": {
+   "kk": "Түйе керуені",
+   "ru": "Караван верблюдов",
+   "en": "Camel caravan"
+  },
+  "material": {
+   "kk": "Түйе, жүк",
+   "ru": "Верблюды, вьюки",
+   "en": "Camels, packs"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Рұзбихан жүк артқан түйе керуендерін сипаттайды. Қақпа алдындағы орны — болжам",
+   "ru": "Рузбихан описывает караваны вьючных верблюдов. Место у ворот — гипотеза",
+   "en": "Ruzbihan describes caravans of pack camels. Their place by the gate is a hypothesis"
+  }
+ },
+ "yard_stock": {
+  "status": "excavated",
+  "source": "R09p",
+  "page": "",
+  "name": {
+   "kk": "Қамыс бумалары, отын",
+   "ru": "Связки камыша, дрова",
+   "en": "Reed bundles, firewood"
+  },
+  "material": {
+   "kk": "Қамыс, ағаш",
+   "ru": "Камыш, дерево",
+   "en": "Reed, wood"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Төбеге қамыс қолданылған («қамыс шірінділері», R09p); тандыр мен камин отынмен жағылған. Аулада қалай жиналғаны — болжам",
+   "ru": "Для кровли использовали камыш («камышовый тлен», R09p); тандыр и камин топили дровами. Как их складывали во дворе — гипотеза",
+   "en": "Reeds were used for roofs (\"reed decay\", R09p); the tandyr and fireplace burned wood. How it was stacked in yards is a hypothesis"
+  }
+ },
+ "gazelle": {
+  "status": "text",
+  "source": "RZ",
+  "page": "с. 75, 140",
+  "name": {
+   "kk": "Жейрен (киік)",
+   "ru": "Джейран",
+   "en": "Goitered gazelle"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Рұзбихан: жыңғыл арасында жейрендер жүрген (с. 75), Сауран маңында — жабайы ешкілер (с. 140). Құлан мен киік те аталады (с. 116). Пішіні — стильдендірілген",
+   "ru": "Рузбихан: в зарослях тамариска водились джейраны (с. 75), у Саурана — дикие козы (с. 140). Упомянуты также куланы и сайгаки (с. 116). Облик стилизован",
+   "en": "Ruzbihan: gazelles lived in the tamarisk thickets (p. 75), wild goats near Sauran (p. 140). Kulans and saigas are also mentioned (p. 116). The look is stylised"
+  }
+ },
+ "dog": {
+  "status": "excavated",
+  "source": "SH21",
+  "page": "",
+  "name": {
+   "kk": "Ит",
+   "ru": "Собака",
+   "en": "Dog"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Қалашықтардағы сүйектер арасында ит сүйектері бар (археозоология). Кейіпкердің соңынан еретіні — ойын үшін",
+   "ru": "Среди костей на городищах есть кости собак (археозоология). То, что пёс ходит за героем, — для игры",
+   "en": "Dog bones are among the finds at the sites (archaeozoology). The dog following you is just for the game"
+  }
+ },
+ "estate_wall": {
+  "status": "text",
+  "source": "B09",
+  "page": "",
+  "name": {
+   "kk": "Бақ қоршауы",
+   "ru": "Ограда сада",
+   "en": "Garden wall"
+  },
+  "material": {
+   "kk": "Пахса",
+   "ru": "Пахса",
+   "en": "Rammed earth"
+  },
+  "size": {
+   "kk": "Учаске 0,5–1 га",
+   "ru": "Участок 0,5–1 га",
+   "en": "Plot 0.5–1 ha"
+  },
+  "what": {
+   "kk": "Қала маңында ≈350 қоныс: үй мен қоршалған учаске — бақтар, жүзімдіктер (әуе суреттері бойынша). Қоршаудың биіктігі — болжам",
+   "ru": "Вокруг города ≈350 усадеб: дом и огороженный участок — сады, виноградники (по аэрофото). Высота ограды — гипотеза",
+   "en": "About 350 estates around the city: a house and a walled plot with gardens and vineyards (from aerial photos). The wall height is a hypothesis"
+  }
+ },
+ "estate_house": {
+  "status": "excavated",
+  "source": "R04",
+  "page": "",
+  "name": {
+   "kk": "Қоныс үйі 7,7 × 7,6 м",
+   "ru": "Дом усадьбы 7,7 × 7,6 м",
+   "en": "Estate house 7.7 × 7.6 m"
+  },
+  "material": {
+   "kk": "Шикі кірпіш 30×20×8 см, пахса",
+   "ru": "Сырец 30×20×8 см, пахса",
+   "en": "Mud brick 30×20×8 cm, rammed earth"
+  },
+  "size": {
+   "kk": "Ішкі бөлме ≈5,4 × 5,3 м; қабырға ≈1,1 м",
+   "ru": "Внутри ≈5,4 × 5,3 м; стены ≈1,1 м",
+   "en": "Inside ≈5.4 × 5.3 m; walls ≈1.1 m"
+  },
+  "what": {
+   "kk": "2004 жылы қазылған: тауашалар, сәкі, кіреберіс бұрыштарында екі ошақ, қамыс төбенің шірінділері, штамппен өрнектелген сылақ. Кейін мазар болуы мүмкін — құлпытас сынықтары табылған",
+   "ru": "Раскопан в 2004 г.: ниши, суфа, два очага в углах у входа, тлен камышовой кровли, штампованная штукатурка. Позже, возможно, стал мазаром — найдены обломки кулпытасов",
+   "en": "Excavated in 2004: niches, a sufa, two hearths by the door, decayed reed roofing, stamped plaster. It may later have become a mazar — fragments of kulpytas were found"
+  }
+ },
+ "vineyard": {
+  "status": "text",
+  "source": "B09",
+  "page": "",
+  "name": {
+   "kk": "Жүзімдік",
+   "ru": "Виноградник",
+   "en": "Vineyard"
+  },
+  "material": {
+   "kk": "Ағаш сөре, жүзім",
+   "ru": "Деревянная шпалера, лоза",
+   "en": "Wooden trellis, vines"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Қоныстарда бақтар мен жүзімдіктер болған (B09). Наурызда жүзім әлі жапырақсыз. Сөренің пішіні — болжам",
+   "ru": "В усадьбах были сады и виноградники (B09). В марте лоза ещё без листьев. Форма шпалеры — гипотеза",
+   "en": "Estates had gardens and vineyards (B09). In March the vines are still bare. The trellis shape is a hypothesis"
+  }
+ },
+ "tile_frag": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 102, рис. 7",
+  "name": {
+   "kk": "Сырлы тақтайша сынығы",
+   "ru": "Обломок поливной облицовки",
+   "en": "Glazed tile fragment"
+  },
+  "material": {
+   "kk": "Сырлы кашин/кірпіш",
+   "ru": "Поливная облицовка",
+   "en": "Glazed facing"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Хана порталы көп түсті сырлы қаптамалардың «кілемімен» жабылған",
+   "ru": "Портал ханаки был покрыт «ковром» полихромных глазурованных облицовок",
+   "en": "The khanaka portal was covered with a \"carpet\" of polychrome glazed facings"
+  }
+ },
+ "kulpytas": {
+  "status": "excavated",
+  "source": "R04",
+  "page": "",
+  "name": {
+   "kk": "Құлпытас сынығы",
+   "ru": "Обломок кулпытаса",
+   "en": "Kulpytas fragment"
+  },
+  "material": {
+   "kk": "Тас",
+   "ru": "Камень",
+   "en": "Stone"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Қала маңындағы қоныс үйінен құлпытас (құлпытас — қабір тасы) сынықтары табылған: үй кейін мазарға айналуы мүмкін",
+   "ru": "В доме усадьбы найдены обломки кулпытасов (надгробных камней): дом мог позже стать мазаром",
+   "en": "Fragments of kulpytas (gravestones) were found in the estate house: it may later have become a mazar"
+  }
+ },
+ "stamp_plaster": {
+  "status": "excavated",
+  "source": "R04",
+  "page": "",
+  "name": {
+   "kk": "Штампталған сылақ",
+   "ru": "Штампованная штукатурка",
+   "en": "Stamped plaster"
+  },
+  "material": {
+   "kk": "Сылақ",
+   "ru": "Штукатурка",
+   "en": "Plaster"
+  },
+  "size": {
+   "kk": "Сынықтар 10–15 см, қалыңд. 4–5 см",
+   "ru": "Фрагменты 10–15 см, толщ. 4–5 см",
+   "en": "Fragments 10–15 cm, 4–5 cm thick"
+  },
+  "what": {
+   "kk": "Геометриялық сызықтық өрнегі бар сылақ сынықтары — үй іші безендірілген",
+   "ru": "Фрагменты штукатурки со штампованным геометрическим узором — дом был украшен",
+   "en": "Plaster fragments with a stamped geometric pattern — the house was decorated"
+  }
+ },
+ "mudbrick": {
+  "status": "excavated",
+  "source": "R09p",
+  "page": "",
+  "name": {
+   "kk": "Шикі кірпіш",
+   "ru": "Кирпич-сырец",
+   "en": "Mud brick"
+  },
+  "material": {
+   "kk": "Кептірілген саз",
+   "ru": "Высушенная глина",
+   "en": "Sun-dried clay"
+  },
+  "size": {
+   "kk": "32 × 20 × 7 см",
+   "ru": "32 × 20 × 7 см",
+   "en": "32 × 20 × 7 cm"
+  },
+  "what": {
+   "kk": "Тұрғын үйлердің қабырғасы осындай кірпіштен қаланған (4-қазба, 2009)",
+   "ru": "Стены жилых домов сложены из такого кирпича (раскоп 4, 2009)",
+   "en": "House walls were built of such bricks (excavation 4, 2009)"
+  }
+ },
+ "tower": {
+  "status": "excavated",
+  "source": "B09",
+  "page": "",
+  "name": {
+   "kk": "Қорған мұнарасы",
+   "ru": "Башня стены",
+   "en": "Wall tower"
+  },
+  "material": {
+   "kk": "Шикі кірпіш, пахса",
+   "ru": "Сырец, пахса",
+   "en": "Mud brick, rammed earth"
+  },
+  "size": {
+   "kk": "Ең биігі — СШ бұрыштағы, 6 м сақталған",
+   "ru": "Самая высокая — СВ угловая, сохр. 6 м",
+   "en": "The tallest, at the NE corner, survives to 6 m"
+  },
+  "what": {
+   "kk": "Дөңгелек, шығыңқы, екі қабатты; жоғарғы қабаты тромптағы күмбезбен жабылған; тар атыс тесіктері (B09). Тістер мен күмбездің пішіні — болжам",
+   "ru": "Круглые, выступающие, двухэтажные; верхний этаж перекрыт куполом на тромпах; узкие бойницы (B09). Форма зубцов и купола — гипотеза",
+   "en": "Round, projecting, two-storeyed; the upper floor had a dome on squinches; narrow loopholes (B09). The shape of merlons and dome is a hypothesis"
+  }
+ },
+ "gate_post": {
+  "status": "excavated",
+  "source": "R05g",
+  "page": "",
+  "name": {
+   "kk": "Қақпа діңгектері",
+   "ru": "Стойки ворот",
+   "en": "Gate posts"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш 21×21×5 және 25×25×5 см",
+   "ru": "Жжёный кирпич 21×21×5 и 25×25×5 см",
+   "en": "Baked brick 21×21×5 and 25×25×5 cm"
+  },
+  "size": {
+   "kk": "Өткел ені 2,75 м (кеш кезең); 9 қатарға дейін сақталған",
+   "ru": "Проезд 2,75 м (поздний период); сохранилось до 9 рядов",
+   "en": "Passage 2.75 m (late period); up to 9 courses survive"
+  },
+  "what": {
+   "kk": "Кеш кезеңде өткелді тарылтқан. 16 м ішкерірек екінші, ішкі қақпа болған (табан тасы 30×30 см, R06g).",
+   "ru": "В поздний период сузили проезд. В 16 м глубже стояли вторые, внутренние ворота (подпятник 30×30 см, R06g).",
+   "en": "In the late period they narrowed the passage. 16 m further in stood a second, inner gate (pivot stone 30×30 cm, R06g)."
+  }
+ },
+ "gate_paving": {
+  "status": "excavated",
+  "source": "R06g",
+  "page": "",
+  "name": {
+   "kk": "Ерте өткелдің төсемі",
+   "ru": "Мощение раннего проезда",
+   "en": "Early passage paving"
+  },
+  "material": {
+   "kk": "Өзен малтатасы, жиектері 0,5–0,7 м",
+   "ru": "Речные голыши, бордюры 0,5–0,7 м",
+   "en": "River pebbles, kerbs 0.5–0.7 m"
+  },
+  "size": {
+   "kk": "Ені 3,4 м, ұзындығы 23 м",
+   "ru": "Ширина 3,4 м, длина 23 м",
+   "en": "3.4 m wide, 23 m long"
+  },
+  "what": {
+   "kk": "Қақпаның ерте кезеңінің жолы.",
+   "ru": "Дорога раннего периода ворот.",
+   "en": "The road of the early gate period."
+  }
+ },
+ "gate_facing": {
+  "status": "excavated",
+  "source": "R06g",
+  "page": "",
+  "name": {
+   "kk": "Сыртқы кірпіш қаптама",
+   "ru": "Наружная облицовка",
+   "en": "Outer brick facing"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш 26–28×26–28×6–8 см",
+   "ru": "Жжёный кирпич 26–28×26–28×6–8 см",
+   "en": "Baked brick 26–28×26–28×6–8 cm"
+  },
+  "size": {
+   "kk": "Өткелден төмен — сатылы қалау (40–80 қатар ашылған)",
+   "ru": "Ниже проезда — ступенчатая кладка (вскрыто 40–80 рядов)",
+   "en": "Below the passage — stepped masonry (40–80 courses exposed)"
+  },
+  "what": {
+   "kk": "Қақпа маңындағы қабырғаны сыртынан қорғаған.",
+   "ru": "Защищала стену у ворот снаружи.",
+   "en": "Protected the wall face near the gate."
+  }
+ },
+ "gate_leaf": {
+  "status": "hypothesis",
+  "source": "R06g",
+  "page": "",
+  "name": {
+   "kk": "Қақпа жапқыштары",
+   "ru": "Створки ворот",
+   "en": "Gate leaves"
+  },
+  "material": {
+   "kk": "Ағаш пен темір (күйген бөрене мен темір бойынша)",
+   "ru": "Дерево и железо (по обгоревшему бревну с железом)",
+   "en": "Wood and iron (after a burnt beam with iron)"
+  },
+  "size": {
+   "kk": "Пішіні мен биіктігі белгісіз",
+   "ru": "Форма и высота неизвестны",
+   "en": "Shape and height unknown"
+  },
+  "what": {
+   "kk": "Табан тастарында жапқыш ұяшықтары бар (Ø12–18 см). Жапқыштың өзі — болжам.",
+   "ru": "На подпятниках есть гнёзда для створок (Ø12–18 см). Сами створки — гипотеза.",
+   "en": "The pivot stones have sockets for the leaves (Ø12–18 cm). The leaves themselves are a hypothesis."
+  }
+ },
+ "earring": {
+  "status": "excavated",
+  "source": "ASM",
+  "page": "веб-страница «Серьги, XIII–XV вв.»",
+  "name": {
+   "kk": "Сырға («қыпшақ» түрі)",
+   "ru": "Серьга («кипчакский» тип)",
+   "en": "Earring (\"Kipchak\" type)"
+  },
+  "material": {
+   "kk": "Металл",
+   "ru": "Металл",
+   "en": "Metal"
+  },
+  "size": {
+   "kk": "Биікт. 3 см, 1,11 г",
+   "ru": "Выс. 3 см, 1,11 г",
+   "en": "H 3 cm, 1.11 g"
+  },
+  "what": {
+   "kk": "XIII–XV ғғ. Сұрақ белгісі пішінді; мұндай сырғалар көшпелі қыпшақтармен байланыстырылады. «Әзірет Сұлтан» қорық-музейінде сақталады.",
+   "ru": "XIII–XV вв. В форме вопросительного знака; такие серьги связывают с кочевниками-кипчаками. Хранится в музее-заповеднике «Әзірет Сұлтан».",
+   "en": "13th–15th c. Shaped like a question mark; such earrings are linked to the nomadic Kipchaks. Kept at the Azret Sultan museum-reserve."
+  }
+ },
+ "gate_pivot": {
+  "status": "excavated",
+  "source": "R05g",
+  "page": "с. 257",
+  "name": {
+   "kk": "Қақпа табан тастары",
+   "ru": "Подпятники ворот",
+   "en": "Gate pivot stones"
+  },
+  "material": {
+   "kk": "Өңделген тас — құлпытастың сынықтары",
+   "ru": "Тёсаный камень — обломки надгробия",
+   "en": "Dressed stone — pieces of a gravestone"
+  },
+  "size": {
+   "kk": "Ұясы Ø 14 см; құлпытас ұзындығы ≈1,1 м",
+   "ru": "Гнёзда Ø 14 см; надгробие ≈1,1 м",
+   "en": "Sockets Ø 14 cm; gravestone ≈1.1 m"
+  },
+  "what": {
+   "kk": "Соңғы кезеңнің қақпа діңгектерінің астынан табылған (2005). Жапқыш осінің ұялары бар; бір құлпытастан кесілген.",
+   "ru": "Найдены под стойками ворот последнего периода (2005). С гнёздами для оси створок; вырублены из одного надгробия.",
+   "en": "Found under the posts of the last-period gate (2005). With sockets for the leaf pivots; cut from one gravestone."
+  }
+ },
+ "quarter_layout": {
+  "status": "hypothesis",
+  "source": "AUTH",
+  "page": "",
+  "name": {
+   "kk": "Тұрғын кварталдар",
+   "ru": "Жилые кварталы",
+   "en": "Residential quarters"
+  },
+  "material": {
+   "kk": "Шикі кірпіш, саз сылақ",
+   "ru": "Сырец, глиняная штукатурка",
+   "en": "Mud brick, clay plaster"
+  },
+  "size": {
+   "kk": "Бөлмелер 5,8×3,6 және 3,6×2,8 м; қабырға 0,8 м (R09p)",
+   "ru": "Комнаты 5,8×3,6 и 3,6×2,8 м; стены 0,8 м (R09p)",
+   "en": "Rooms 5.8×3.6 and 3.6×2.8 m; walls 0.8 m (R09p)"
+  },
+  "what": {
+   "kk": "Бөлмелердің өлшемі — 4-қазбадан (R09p). Бірақ көшелер торы мен үйлердің орны жарияланбаған: тығыз кварталдар мен тұйық көшелер — S16 (с. 94) пен B09 сипаттамасына негізделген біздің болжам.",
+   "ru": "Размеры комнат — из раскопа 4 (R09p). Но сетка улиц и расстановка домов не опубликованы: плотные кварталы и тупики — наша гипотеза по описанию S16 (с. 94) и B09.",
+   "en": "Room sizes come from trench 4 (R09p). But the street grid and house positions are not published: the dense quarters and dead ends are our hypothesis based on S16 (p. 94) and B09."
+  }
+ },
+ "karkhana_tools": {
+  "status": "hypothesis",
+  "source": "AUTH",
+  "page": "",
+  "name": {
+   "kk": "Кархана құралдары",
+   "ru": "Инструменты карханы",
+   "en": "Karkhana tools"
+  },
+  "material": {
+   "kk": "Тері, темір, мыс, ағаш",
+   "ru": "Кожа, железо, медь, дерево",
+   "en": "Leather, iron, copper, wood"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Көрік, төс, балға, қысқыш, мыс ыдыстар, тері кептіретін рама — болжам: тері мен мүйіз өңделгені белгілі (S16), бірақ құралдардың пішіні мен орны табылмаған. Ошақтар, тигельдер, шлак — қазбадан (sources/KARKHANA_NOTES.md).",
+   "ru": "Меха, наковальня, молот, клещи, медные сосуды, рама для шкур — гипотеза: обработка кожи и рога засвидетельствована (S16), но форма и место инструментов не найдены. Очаги, тигли, шлак — из раскопок (sources/KARKHANA_NOTES.md).",
+   "en": "Bellows, anvil, hammer, tongs, copper vessels, hide frame — hypothesis: leather and horn working is attested (S16), but the tools’ form and place were not found. Hearths, crucibles and slag come from the dig (sources/KARKHANA_NOTES.md)."
+  }
+ },
+ "karkhana_hearth": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 104–105",
+  "name": {
+   "kk": "Ошақтар (9)",
+   "ru": "Очаги (9)",
+   "en": "Hearths (9)"
+  },
+  "material": {
+   "kk": "Саз, күл, көмір",
+   "ru": "Глина, зола, уголь",
+   "en": "Clay, ash, charcoal"
+  },
+  "size": {
+   "kk": "Дөңгелек және тікбұрышты",
+   "ru": "Круглые и прямоугольные",
+   "en": "Round and rectangular"
+  },
+  "what": {
+   "kk": "25-залда кіреберіс, оңтүстік және батыс қабырғалар бойында 9 ошақ табылған, ішінде күл мен көмір. Екеуінің үстіндегі саз күмбез — болжам.",
+   "ru": "В зале 25 вдоль входа, южной и западной стен найдено 9 очагов, заполненных золой и углём. Глиняные купола над двумя из них — гипотеза.",
+   "en": "Nine hearths filled with ash and charcoal were found in hall 25 along the entrance, south and west walls. Clay domes over two of them are a hypothesis."
+  }
+ },
+ "karkhana_crucible": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 106, рис. 11",
+  "name": {
+   "kk": "Тигельдер мен шлак",
+   "ru": "Тигли и шлак",
+   "en": "Crucibles and slag"
+  },
+  "material": {
+   "kk": "Саз; шыны тәрізді шлак",
+   "ru": "Глина; стекловидный шлак",
+   "en": "Clay; glassy slag"
+  },
+  "size": {
+   "kk": "Тигель Ø≈7 см, биікт. ≈15 см; құю науасы 18×30×3,5 см",
+   "ru": "Тигли Ø≈7 см, выс. ≈15 см; литейный желобок 18×30×3,5 см",
+   "en": "Crucibles Ø≈7 cm, H ≈15 cm; pouring trough 18×30×3.5 cm"
+  },
+  "what": {
+   "kk": "Мыс, қола, темір балқытқан. Пеш қабырғасының жасыл шлакты сынықтары да табылған.",
+   "ru": "Плавили медь, бронзу, железо. Найдены и обломки стенок печей с зелёным шлаком.",
+   "en": "Copper, bronze and iron were smelted. Fragments of furnace walls with green slag were also found."
+  }
+ },
+ "karkhana_bellows": {
+  "status": "hypothesis",
+  "source": "AUTH",
+  "page": "",
+  "name": {
+   "kk": "Көрік",
+   "ru": "Меха",
+   "en": "Bellows"
+  },
+  "material": {
+   "kk": "Тері, ағаш",
+   "ru": "Кожа, дерево",
+   "en": "Leather, wood"
+  },
+  "size": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "what": {
+   "kk": "Балқыту үшін ауа керек болғанымен, көріктің өзі табылмаған — пішіні мен орны болжам.",
+   "ru": "Для плавки нужен был дутьё, но сами меха не найдены — их форма и место гипотеза.",
+   "en": "Smelting needs forced air, but no bellows were found — their form and place are a hypothesis."
+  }
+ },
+ "portal_base": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 110–111",
+  "name": {
+   "kk": "Портал негізі (қазылған)",
+   "ru": "Основание портала (раскопано)",
+   "en": "Portal base (excavated)"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш; баспалдақ 45×45×7 см керамика тақталар",
+   "ru": "Жжёный кирпич; ступени из керамических плит 45×45×7 см",
+   "en": "Baked brick; steps of 45×45×7 cm ceramic slabs"
+  },
+  "size": {
+   "kk": "Медресе: кіреберіс айван 2,5 × 2,25 м, баспалдақ 3,3 × 4,5 м, есік 1,9 м",
+   "ru": "Медресе: входной айван 2,5 × 2,25 м, лестница 3,3 × 4,5 м, дверь 1,9 м",
+   "en": "Madrasa: entrance aivan 2.5 × 2.25 m, stair 3.3 × 4.5 m, door 1.9 m"
+  },
+  "what": {
+   "kk": "Жоспары мен төменгі қатарлары қазбамен ашылған. Ойында жасыл — тек ≈1,2 м-ге дейін.",
+   "ru": "План и нижние ряды вскрыты раскопками. В игре зелёным показано только до ≈1,2 м.",
+   "en": "The plan and lowest courses were excavated. In the game only up to ≈1.2 m is green."
+  }
+ },
+ "portal_top": {
+  "status": "hypothesis",
+  "source": "S16",
+  "page": "с. 96, 103, 111",
+  "name": {
+   "kk": "Порталдың жоғарғы бөлігі (болжам)",
+   "ru": "Верх портала (гипотеза)",
+   "en": "Upper portal (hypothesis)"
+  },
+  "material": {
+   "kk": "—",
+   "ru": "—",
+   "en": "—"
+  },
+  "size": {
+   "kk": "Биіктігі жарияланбаған",
+   "ru": "Высота не опубликована",
+   "en": "Height not published"
+  },
+  "what": {
+   "kk": "Медресе: «айван үстінде биік арка болған деп болжауға болады» (с. 111). Хана: «аласа портал, кең айванмен» (с. 103) — сондықтан ойында аласа. Мешіт: тек оң пилонның негізі сақталған (с. 96).",
+   "ru": "Медресе: «над айваном можно предполагать высокую арку» (с. 111). Ханака: «не высокий портал с широким айваном» (с. 103) — поэтому в игре он низкий. Мечеть: сохранилось лишь основание правого пилона (с. 96).",
+   "en": "Madrasa: 'a high arch over the aivan can be supposed' (p. 111). Khanaka: 'a low portal with a wide aivan' (p. 103), so it is low in the game. Mosque: only the base of the right pylon survives (p. 96)."
+  }
+ },
+ "portal_pylon": {
+  "status": "excavated",
+  "source": "S16",
+  "page": "с. 96",
+  "name": {
+   "kk": "Мешіт порталының оң пилоны",
+   "ru": "Правый пилон портала мечети",
+   "en": "Right pylon of the mosque portal"
+  },
+  "material": {
+   "kk": "Күйдірілген кірпіш",
+   "ru": "Жжёный кирпич",
+   "en": "Baked brick"
+  },
+  "size": {
+   "kk": "Ені 1,8 м; қасбеттен 2,2 м шығып тұр; айван 4,0 × 3,6 м; бүкіл портал ≈7,2 м (есеп)",
+   "ru": "Ширина 1,8 м; выступает за фасад на 2,2 м; айван 4,0 × 3,6 м; весь портал ≈7,2 м (расчёт)",
+   "en": "1.8 m wide; projects 2.2 m from the façade; aivan 4.0 × 3.6 m; whole portal ≈7.2 m (calculated)"
+  },
+  "what": {
+   "kk": "«Кіреберіс порталдан тек оң пилонның негізі сақталған» — порталдың қалғаны есеп пен болжам.",
+   "ru": "«От входного портала сохранилось лишь основание правого пилона» — остальной портал восстановлен расчётом и гипотезой.",
+   "en": "'Of the entrance portal only the base of the right pylon survives' — the rest is calculation and hypothesis."
+  }
+ }
+}

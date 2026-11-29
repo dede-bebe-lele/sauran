@@ -1,0 +1,7 @@
+Models in this folder were built in Blender 5.3 by script (blender/*.py) for this project:
+  person3_*.glb (hero3.py, after the author's own character sheet), courtyard.glb (courtyard.py), house.glb, tree1-3.glb.
+Third-party assets (all free, credited per rule 7.3):
+  - Poly Haven textures, CC0 1.0 — https://polyhaven.com : clay_plaster, brown_mud_dry, plastered_wall_02, dirt_floor (public/tex/ph).
+  - Kenney "Food Kit" and "Survival Kit", CC0 1.0 — https://kenney.nl : mortar-pestle, bucket, bag, bag-flat, rock-sand-a (inside courtyard.glb).
+Tools: Blender (GPL), glTF-Transform CLI (MIT, https://gltf-transform.dev) for meshopt + WebP compression.
+Development AI tools (rule 5.3): Claude Code (Anthropic) — code and Blender scripts; OpenAI Codex CLI — read-only art/tech review.

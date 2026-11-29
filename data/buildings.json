@@ -1,0 +1,280 @@
+{
+ "madrasa": {
+  "title": {
+   "kk": "Медресе (1515)",
+   "ru": "Медресе (1515)",
+   "en": "Madrasa (1515)"
+  },
+  "purpose": {
+   "kk": "Діни оқу орны: худжраларда шәкірттер тұрып оқыған, дәрісхана мен шағын мешіті болған.",
+   "ru": "Духовная школа: в худжрах жили и учились студенты, были аудитория-дарсхана и малая мечеть.",
+   "en": "A religious college: students lived and studied in the cells (hujras); it had a lecture hall (darskhana) and a small mosque."
+  },
+  "summary": {
+   "kk": "Порталы екі мұнаралы ғимарат. Уасыфи бойынша 1515 жылы салынып біткен. Мұнаралар 1867 және 1878 жылдары құлаған.",
+   "ru": "Здание с порталом и двумя минаретами. По Васифи, достроено в 1515 г. Минареты рухнули в 1867 и 1878 гг.",
+   "en": "A building with a portal flanked by two minarets. According to Vasifi it was completed in 1515. The minarets collapsed in 1867 and 1878."
+  },
+  "photos": [
+   {
+    "file": "turkestan_album_1866.jpg",
+    "cap": {
+     "kk": "1866 ж. «Түркістан альбомы»: екі мұнара әлі тұр (медресе мұнаралары деп саналады).",
+     "ru": "1866 г., «Туркестанский альбом»: оба минарета ещё стоят (считаются минаретами медресе).",
+     "en": "1866, Turkestan Album: both minarets still standing (identified as the madrasa minarets)."
+    }
+   }
+  ]
+ },
+ "khanaka": {
+  "title": {
+   "kk": "Хана (ерте медресе?)",
+   "ru": "Ханака (раннее медресе?)",
+   "en": "Khanaqah (early madrasa?)"
+  },
+  "purpose": {
+   "kk": "Сопылар тұрған және жиналған орын деп саналады; атауы даулы — ерте медресе немесе сарай болуы мүмкін.",
+   "ru": "Считается обителью и местом собраний суфиев; назначение спорно — возможно, раннее медресе или дворец.",
+   "en": "Thought to be a Sufi lodge; its purpose is debated — possibly an early madrasa or a palace."
+  },
+  "summary": {
+   "kk": "Порталы түрлі түсті кашинмен қапталған. Медресемен көшенің екі жағында бір осьте тұр — «қош» ансамблі. Қасбетінде дүкен-тауашалар болған.",
+   "ru": "Портал покрыт полихромными изразцами. Стоит с медресе на одной оси через улицу — ансамбль «кош». В нишах фасада были лавки.",
+   "en": "Its portal was faced with polychrome tiles. It faces the madrasa across the street on one axis — a 'qosh' ensemble. Shops occupied niches in its facade."
+  },
+  "photos": [
+   {
+    "file": "Sauran_1_jpg.jpg",
+    "cap": {
+     "kk": "Регистандағы қазылған кірпіш қабырғалар (Я. Федоров, CC BY-SA 4.0).",
+     "ru": "Раскопанные кирпичные стены на Регистане (Я. Федоров, CC BY-SA 4.0).",
+     "en": "Excavated brick walls at the Registan (Y. Fedorov, CC BY-SA 4.0)."
+    }
+   }
+  ]
+ },
+ "mosque": {
+  "title": {
+   "kk": "Жұма мешіті",
+   "ru": "Пятничная мечеть",
+   "en": "Friday Mosque"
+  },
+  "purpose": {
+   "kk": "Қаланың басты мешіті: жұма намазы осында оқылған. Кейін ішінде қыш шеберханасы жұмыс істеген.",
+   "ru": "Главная мечеть города для пятничной молитвы. Позже внутри работала гончарная мастерская.",
+   "en": "The city's main mosque for Friday prayer. Later a pottery workshop operated inside it."
+  },
+  "summary": {
+   "kk": "Регистанның солтүстік-батыс бұрышында. Михраб бөлігі — 5 неф, 2 қатар бағана. Ауласында құдық бар.",
+   "ru": "В северо-западном углу Регистана. Михрабная часть — 5 нефов в 2 ряда столбов. Во дворе колодец.",
+   "en": "In the north-west corner of the Registan. The mihrab hall has 5 naves in 2 rows of pillars. A well stands in the courtyard."
+  },
+  "photos": [
+   {
+    "file": "Sauran_3_jpg.jpg",
+    "cap": {
+     "kk": "Қазылған кірпіш едендер (Я. Федоров, CC BY-SA 4.0).",
+     "ru": "Раскопанные кирпичные полы (Я. Федоров, CC BY-SA 4.0).",
+     "en": "Excavated brick floors (Y. Fedorov, CC BY-SA 4.0)."
+    }
+   }
+  ]
+ },
+ "gate": {
+  "title": {
+   "kk": "Солтүстік қақпа",
+   "ru": "Северные ворота",
+   "en": "North Gate"
+  },
+  "purpose": {
+   "kk": "Қалаға кіретін басты жол. Екі мұнара арасындағы ұзын дәліз жауды тоқтатуға арналған.",
+   "ru": "Главный въезд в город. Длинный коридор между двумя башнями задерживал противника.",
+   "en": "The main entrance to the city. A long corridor between two towers slowed attackers down."
+  },
+  "summary": {
+   "kk": "Дәліз 20–25 × 5 м. Ерте кезеңде өткел 3,4 м, кейін 2,75 м. Алдында ор мен көпір.",
+   "ru": "Коридор 20–25 × 5 м. Ранний проезд 3,4 м, поздний 2,75 м. Перед воротами ров и мост.",
+   "en": "Corridor 20–25 × 5 m. The early passage was 3.4 m wide, later narrowed to 2.75 m. A moat and bridge lay in front."
+  },
+  "photos": [
+   {
+    "file": "Sawran_Kazakhstan_01_jpg.jpg",
+    "cap": {
+     "kk": "Қазіргі қақпа дәлізі (Man77, CC BY-SA 3.0).",
+     "ru": "Коридор ворот сегодня (Man77, CC BY-SA 3.0).",
+     "en": "The gate corridor today (Man77, CC BY-SA 3.0)."
+    }
+   }
+  ]
+ },
+ "wall": {
+  "title": {
+   "kk": "Қала қабырғасы",
+   "ru": "Городская стена",
+   "en": "City Wall"
+  },
+  "purpose": {
+   "kk": "Қаланы қорғау. Рұзбихан (1509): «биік қабырға… алынбайтын ор».",
+   "ru": "Защита города. Рузбихан (1509): «высокая стена… неприступный ров».",
+   "en": "Defence. Ruzbihan (1509): 'a high wall… an impregnable moat'."
+  },
+  "summary": {
+   "kk": "Шикі кірпіш пен пахса, стилобат 2–3 м. Ұзындығы ~2360 м.",
+   "ru": "Сырец и пахса на стилобате 2–3 м. Длина около 2360 м.",
+   "en": "Mud brick and rammed earth (pakhsa) on a 2–3 m plinth. About 2,360 m long."
+  },
+  "photos": [
+   {
+    "file": "turkestan_album_1871.jpg",
+    "cap": {
+     "kk": "1871 ж. «Түркістан альбомы»: Сауран қабырғалары.",
+     "ru": "1871 г., «Туркестанский альбом»: стены Саурана.",
+     "en": "1871, Turkestan Album: the walls of Sauran."
+    }
+   },
+   {
+    "file": "Sawran_Kazakhstan_03_jpg.jpg",
+    "cap": {
+     "kk": "Қазіргі қабырға (Man77, CC BY-SA 3.0).",
+     "ru": "Стена сегодня (Man77, CC BY-SA 3.0).",
+     "en": "The wall today (Man77, CC BY-SA 3.0)."
+    }
+   }
+  ]
+ },
+ "houses": {
+  "title": {
+   "kk": "Тұрғын үй",
+   "ru": "Жилой дом",
+   "en": "Dwelling"
+  },
+  "purpose": {
+   "kk": "Отбасы тұрған үй: бөлмеде тандыр, сәкі, ташнау; төбесі ағаш пен қамыстан.",
+   "ru": "Дом семьи: в комнате тандыр, суфа, ташнау; кровля из дерева и камыша.",
+   "en": "A family house: a room with a tandyr oven, a sufa platform and a washing spot (tashnau); roof of timber and reeds."
+  },
+  "summary": {
+   "kk": "XV–XVI ғғ. 4-қазбадағы үй: шикі кірпіш, гипс сылақ, күйдірілген кірпіш еден, камин.",
+   "ru": "Дом XV–XVI вв. из раскопа 4: сырец, гипсовая штукатурка, пол из жжёного кирпича, камин.",
+   "en": "A 15th–16th c. house from excavation 4: mud brick, gypsum plaster, a baked-brick floor and a fireplace."
+  },
+  "photos": [
+   {
+    "file": "Sawran_Kazakhstan_04_jpg.jpg",
+    "cap": {
+     "kk": "Қазылған кірпіш қалау (Man77, CC BY-SA 3.0).",
+     "ru": "Раскопанная кирпичная кладка (Man77, CC BY-SA 3.0).",
+     "en": "Excavated brickwork (Man77, CC BY-SA 3.0)."
+    }
+   }
+  ]
+ },
+ "kariz": {
+  "title": {
+   "kk": "Кәріз",
+   "ru": "Кяриз",
+   "en": "Karez"
+  },
+  "purpose": {
+   "kk": "Жер асты суын жинап, егістік пен бауларға жеткізген жүйе.",
+   "ru": "Система, собиравшая подземные воды и подававшая их на поля и в сады.",
+   "en": "A system that collected groundwater and carried it to fields and gardens."
+  },
+  "summary": {
+   "kk": "261 желі, ~124 км, 9–10 мың құдық. Құдықтар ~15 м сайын.",
+   "ru": "261 линия, ~124 км, 9–10 тыс. колодцев. Колодцы через ~15 м.",
+   "en": "261 lines, ~124 km, 9–10 thousand wells, spaced ~15 m apart."
+  },
+  "photos": []
+ },
+ "aul": {
+  "title": {
+   "kk": "Қала сыртындағы ауыл",
+   "ru": "Аул у стен города",
+   "en": "Nomad camp outside the walls"
+  },
+  "purpose": {
+   "kk": "Көшпелі қазақтардың қонысы. 1509 жылы қазақтар Сауран маңында болған (Рұзбихан).",
+   "ru": "Стоянка кочевников-казахов. В 1509 г. казахи были у Саурана (Рузбихан).",
+   "en": "A camp of nomadic Kazakhs. In 1509 Kazakhs were near Sauran (Ruzbihan)."
+  },
+  "summary": {
+   "kk": "Киіз үйлер мен арбадағы үйлер; түйе, жылқы, қой.",
+   "ru": "Юрты и жилища на арбах; верблюды, лошади, овцы.",
+   "en": "Yurts and wagon-houses; camels, horses, sheep."
+  },
+  "photos": []
+ },
+ "nature": {
+  "title": {
+   "kk": "Оазис табиғаты",
+   "ru": "Природа оазиса",
+   "en": "Oasis nature"
+  },
+  "purpose": {
+   "kk": "Қаланы қоршаған дала, су, бақ және мал — наурыз 1509 жылғы күйі",
+   "ru": "Степь, вода, сады и скот вокруг города — как в марте 1509 года",
+   "en": "The steppe, water, gardens and herds around the city — as in March 1509"
+  },
+  "summary": {
+   "kk": "Тек дереккөзде аталған өсімдіктер мен жануарлар көрсетілген.",
+   "ru": "Показаны только растения и животные, названные в источниках.",
+   "en": "Only plants and animals named in the sources are shown."
+  },
+  "photos": []
+ },
+ "estate": {
+  "title": {
+   "kk": "Қала маңындағы қоныс",
+   "ru": "Загородная усадьба",
+   "en": "Suburban estate"
+  },
+  "purpose": {
+   "kk": "Үй мен бақ: жеміс бағы, жүзімдік",
+   "ru": "Дом с садом: плодовый сад, виноградник",
+   "en": "A house with an orchard and a vineyard"
+  },
+  "summary": {
+   "kk": "Қаланың айналасында ≈350 осындай қоныс болған (B09).",
+   "ru": "Вокруг города было ≈350 таких усадеб (B09).",
+   "en": "About 350 such estates surrounded the city (B09)."
+  },
+  "photos": []
+ },
+ "city": {
+  "title": {
+   "kk": "Сауран қаласы",
+   "ru": "Город Сауран",
+   "en": "The city of Sauran"
+  },
+  "purpose": {
+   "kk": "XV–XVI ғғ. Сырдария бойындағы қала",
+   "ru": "Город на Сырдарье XV–XVI вв.",
+   "en": "A 15th–16th-century city on the Syr Darya"
+  },
+  "summary": {
+   "kk": "",
+   "ru": "",
+   "en": ""
+  },
+  "photos": []
+ },
+ "bazaar": {
+  "title": {
+   "kk": "Регистандағы базар (болжам)",
+   "ru": "Базар на Регистане (гипотеза)",
+   "en": "Market on the Registan (hypothesis)"
+  },
+  "purpose": {
+   "kk": "Алаңда сауда болған-болмағаны белгісіз: алаң қазбамен дәлелденген, ал сөрелердің орны — жоқ.",
+   "ru": "Была ли торговля на самой площади — неизвестно: площадь доказана раскопками, а места лавок — нет.",
+   "en": "Whether trade happened on the square itself is unknown: the square is proven by excavation, the stall positions are not."
+  },
+  "summary": {
+   "kk": "Дүкендер хана қасбетінің аркалы тауашаларында болғаны белгілі (S16, с. 103). Алаңдағы сөрелер — ойын үшін жасалған болжам.",
+   "ru": "Известно, что лавки были в арочных нишах фасада ханаки (S16, с. 103). Лавки на площади — гипотеза для игры.",
+   "en": "Shops are known to have stood in the arched niches of the khanaka facade (S16, p. 103). Stalls on the square are a hypothesis for the game."
+  },
+  "photos": []
+ }
+}

@@ -1,0 +1,639 @@
+{
+ "_sources": {
+  "S16": {
+   "cite": "Смагулов Е.А. Застройка центральной площади города Сауран XIV–XVI вв. // Поволжская археология. 2016. № 2 (16). С. 93–119.",
+   "url": "https://cyberleninka.ru/article/n/zastroyka-tsentralnoy-ploschadi-goroda-sauran-xiv-xvi-vv"
+  },
+  "S08": {
+   "cite": "Смагулов Е.А. Средневековый археологический комплекс Сауран в Южном Казахстане // Transoxiana. 2008. № 13.",
+   "url": "https://web.archive.org/web/2019/http://www.transoxiana.org/13/smagulov-sauran-rus.php"
+  },
+  "SD08": {
+   "cite": "Sala R., Deom J.-M. The 261 Karez of the Sauran Region (Middle Syrdarya) // Transoxiana. 2008. № 13.",
+   "url": "https://web.archive.org/web/2019/http://www.transoxiana.org/13/"
+  },
+  "SDC10": {
+   "cite": "Sala R., Deom J.-M., Clarke D. The «karez» of the Sauran Region (Turkestan oasis) // Water Science & Technology: Water Supply. 2010. Vol. 10, № 4.",
+   "url": "http://www.lgakz.org/"
+  },
+  "R04": {
+   "cite": "Бейсебаев А.И., Шербаев Р.К. Отчёт об археологических исследованиях на городище Сауран // Культурное наследие-2004. Алматы, 2005.",
+   "url": "https://archaeology.kz/ru/expeditions/619-otchet-ob-arheologicheskih-issledovaniyah-na-gorodishe-sauran"
+  },
+  "R05g": {
+   "cite": "Елеуов М. и др. Раскоп на северо-восточном въезде средневекового городища Сауран // Отчёт… «Культурное наследие» 2005.",
+   "url": "https://archaeology.kz/ru/expeditions/685-raskop-na-severo-vostochnom-vezde-srednevekovogo-gorodisha-sauran"
+  },
+  "R06g": {
+   "cite": "Елеуов М. и др. Раскопки 2006 года на северо-восточном въезде городища Сауран // Отчёт… «Культурное наследие» 2006.",
+   "url": "https://archaeology.kz/ru/expeditions/804-raskopki-2006-goda-na-severo-vostochnom-vezde-srednevekovogo-gorodisha-sauran"
+  },
+  "R06m": {
+   "cite": "Ержигитова А.А., Смагулов Е.А., Туякбаев М.А. Жума мечеть на Регистане Саурана // Отчёт… 2006.",
+   "url": "https://archaeology.kz/ru/expeditions/768-zhuma-mechet-na-registane-saurana"
+  },
+  "R06md": {
+   "cite": "Байпаков К.М., Акылбек С.Ш. Раскопки сауранского медресе в полевом сезоне 2006 года // Отчёт… 2006.",
+   "url": "https://archaeology.kz/ru/expeditions/770-raskopki-sauranskogo-medrese-v-polevom-sezone-2006-goda"
+  },
+  "R07e": {
+   "cite": "Ержигитова А.А. Продолжение исследования архитектурного ансамбля Сауранского Регистана // Отчёт… 2007.",
+   "url": "https://archaeology.kz/ru/expeditions/858-prodolzhenie-issledovaniya-arhitekturnogo-ansamblya-sauranskogo-registana"
+  },
+  "R09": {
+   "cite": "Ержигитова А.А., Лушпенко, Смагулов Е.А. Продолжение исследования объекта 3 на центральной площади Саурана // Отчёт… 2009.",
+   "url": "https://archaeology.kz/ru/expeditions/1001-prodolzhenie-issledovaniya-obekta-3-na-tsentralnoi-ploshadi-saurana"
+  },
+  "R09p": {
+   "cite": "Шохаев, Акылбек. Отчёт об археологических исследованиях на раскопе 4 городища Сауран в 2009 году.",
+   "url": "https://archaeology.kz/ru/expeditions/1003-otchet-ob-arheologicheskih-issledovaniyah-na-raskope-4-gorodisha-sauran-v-2009-godu"
+  },
+  "L1870": {
+   "cite": "Лерх П.И. Археологическая поездка в Туркестанский край в 1867 г. СПб., 1870. С. 12–15 (цит. по: Смагулов 2008).",
+   "url": ""
+  },
+  "V": {
+   "cite": "Васифи Зайн ад-дин. Бадаи ал-вакаи / пер. А.Н. Болдырева. 1957 (цит. по: Смагулов 2016, с. 110).",
+   "url": "https://cyberleninka.ru/article/n/zastroyka-tsentralnoy-ploschadi-goroda-sauran-xiv-xvi-vv"
+  },
+  "RZ": {
+   "cite": "Фазлаллах ибн Рузбихан Исфахани. Михман-наме-йи Бухара / пер. Р.П. Джалиловой. М.: Восточная литература, 1976.",
+   "url": "http://vostlit.narod.ru"
+  },
+  "B09": {
+   "cite": "Бурханов А.А. Золотоордынские города бассейна Сырдарьи // История и современность. 2009. № 2 (10).",
+   "url": ""
+  },
+  "M81": {
+   "cite": "Муканов М.С. Казахская юрта. Алма-Ата: Кайнар, 1981.",
+   "url": ""
+  },
+  "SH21": {
+   "cite": "Шагирбаев М. и др. Археозоологические материалы городища Культобе // Археология Казахстана. 2021. № 3 (13).",
+   "url": "https://doi.org/10.52967/akz2021.3.13.108.133"
+  },
+  "AUTH": {
+   "cite": "Реконструкция авторов проекта / Авторлар реконструкциясы / Project authors' reconstruction",
+   "url": ""
+  },
+  "AK75": {
+   "cite": "Акишев К.А. и др. // Древности Казахстана. Алма-Ата: Наука, 1975 (Отрар: жилище, с. 33–34)",
+   "url": ""
+  },
+  "SH21m": {
+   "cite": "Шагирбаев М.С. О становлении археозоологии в Казахстане (к 95-летию Л.А. Макаровой) // Археология Казахстана. 2021. № 4 (14). С. 148–169",
+   "url": "https://doi.org/10.52967/akz2021.4.14.148.169"
+  },
+  "P52": {
+   "cite": "Пугаченкова Г.А. К истории костюма Средней Азии и Ирана XV — первой половины XVI в. // Труды САГУ. Ташкент, 1952",
+   "url": ""
+  },
+  "KH87": {
+   "cite": "Ходжайов Т.К. Палеоантропология Средней Азии эпохи средневековья. Ташкент, 1987 (табл. 126–127)",
+   "url": ""
+  },
+  "AS": {
+   "cite": "«Әзірет Сұлтан» музей-қорығы. Сауран қалашығының сипаттамасы (azretsultan.kz, 2025) — анықтамалық дерек",
+   "url": "https://azretsultan.kz"
+  },
+  "R05a": {
+   "cite": "Байпаков К.М., Ержигитова А.А., Бейсебаев А.И., Железчиков Б.Ф., Смагулов Е.А., Туякбаев М.К., Талеев Д.А. Исследования городища средневекового Саурана // Отчёт об археологических исследованиях по Гос. программе «Культурное наследие» в 2005 году. Алматы, 2005. С. 304–307",
+   "url": "https://archaeology.kz/ru/expeditions/705-issledovaniya-gorodisha-srednevekovogo-saurana"
+  },
+  "R07k": {
+   "cite": "Ержигитова А.А. Продолжение исследования архитектурного ансамбля Сауранского Регистана // Отчёт… «Культурное наследие» в 2007 году. Алматы, 2008",
+   "url": "https://archaeology.kz/ru/expeditions/858-prodolzhenie-issledovaniya-arhitekturnogo-ansamblya-sauranskogo-registana"
+  },
+  "ASM": {
+   "cite": "Национальный историко-культурный музей-заповедник «Әзірет Сұлтан». Серьги, XIII–XV вв. (веб-страница, 25.11.2022)",
+   "url": "https://azretsultan.kz/rus/sergi-hiii-hv-vv/"
+  }
+ },
+ "objects": {
+  "gate": {
+   "period": "XIV–XVIII",
+   "facts": [
+    {
+     "status": "text",
+     "source": "RZ",
+     "page": "с. 140",
+     "text": {
+      "kk": "1509 жылы Рұзбихан: қала биік қабырғамен қоршалған, айналасындағы алынбайтын ор «қазақтардың кіруіне кедергі болады». Бұл еңбекте Сауран «Сабрам» деп аталады.",
+      "ru": "В 1509 г. Рузбихан: город окружён высокой стеной, а неприступный ров вокруг «препятствует казахам войти». В этом сочинении Сауран назван «Сабрам».",
+      "en": "In 1509 Ruzbihan wrote that the city was enclosed by a high wall and an impregnable moat that 'prevents the Kazakhs from entering'. In his text Sauran is called 'Sabram'."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "R05g",
+     "page": "",
+     "text": {
+      "kk": "Дәліз 20–25 × 5 м; қабырғалар мен мұнаралар шикі кірпіштен (40×20×8 см), 5,5–8 м биіктікке дейін сақталған.",
+      "ru": "Коридор 20–25 × 5 м; стены и башни из сырца (40×20×8 см) сохранились на высоту 5,5–8 м.",
+      "en": "Corridor 20–25 × 5 m; walls and towers of mud brick (40×20×8 cm) survive to a height of 5.5–8 m."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "R06g",
+     "page": "",
+     "text": {
+      "kk": "Ерте кезеңде өткел 3,4 м, өзен тасымен төселген; кейін 2,75 м-ге дейін тарылған.",
+      "ru": "Ранний проезд 3,4 м, мощён речным булыжником; позднее сужен до 2,75 м.",
+      "en": "The early passage was 3.4 m wide and paved with river cobbles; later it was narrowed to 2.75 m."
+     }
+    },
+    {
+     "status": "hypothesis",
+     "source": "AUTH",
+     "page": "",
+     "text": {
+      "kk": "Қақпа жармаларының пішіні мен мұнаралардың жоғарғы бөлігі сақталмаған — бұл болжам.",
+      "ru": "Форма створок и верх башен не сохранились — это гипотеза.",
+      "en": "The shape of the gate leaves and the tops of the towers do not survive — this is a hypothesis."
+     }
+    }
+   ]
+  },
+  "wall": {
+   "period": "XIV–XVIII",
+   "facts": [
+    {
+     "status": "excavated",
+     "source": "R04",
+     "page": "",
+     "text": {
+      "kk": "Қабырға шикі кірпіш пен пахсадан, 2–3 м стилобатта; 3–6 м биіктікке дейін сақталған.",
+      "ru": "Стена из сырца и пахсы на стилобате 2–3 м; сохранилась на 3–6 м.",
+      "en": "The wall is of mud brick and rammed earth on a 2–3 m plinth; it survives to 3–6 m."
+     }
+    },
+    {
+     "status": "text",
+     "source": "RZ",
+     "page": "с. 140",
+     "text": {
+      "kk": "Рұзбихан: «тез алуға болмайтын биік қабырға».",
+      "ru": "Рузбихан: «высокая стена, которую нельзя быстро взять».",
+      "en": "Ruzbihan: 'a high wall that cannot be taken quickly'."
+     }
+    },
+    {
+     "status": "text",
+     "source": "B09",
+     "page": "",
+     "text": {
+      "kk": "Мақдисидің «жеті қабырғасы» моңғолға дейінгі Сауранға (Қаратөбе) қатысты — XVI ғасырдағы қалаға емес.",
+      "ru": "«Семь стен» у Макдиси относятся к домонгольскому Саурану (Каратобе), а не к городу XVI в.",
+      "en": "Al-Maqdisi's 'seven walls' refer to pre-Mongol Sauran (Karatobe), not to the 16th-century city."
+     }
+    }
+   ]
+  },
+  "khanaka": {
+   "period": "XIV–XV",
+   "facts": [
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 102–103",
+     "text": {
+      "kk": "Ашылған бөлігі 51×40 м; аула 11,5×14,8 м; кемінде 18 худжра (3,0×3,2 м).",
+      "ru": "Вскрыто 51×40 м; двор 11,5×14,8 м; не менее 18 худжр (3,0×3,2 м).",
+      "en": "Exposed area 51×40 m; courtyard 11.5×14.8 m; at least 18 cells (3.0×3.2 m)."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 102, рис. 7",
+     "text": {
+      "kk": "Порталы түрлі түсті жылтыр кашин «кілемімен» қапталған.",
+      "ru": "Портал покрыт «ковром» полихромных глазурованных облицовок.",
+      "en": "The portal was covered with a 'carpet' of polychrome glazed tiles."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 101",
+     "text": {
+      "kk": "Медресе мен хана порталдары көшенің екі жағында бір осьте қарама-қарсы — «қош» ансамблі.",
+      "ru": "Порталы медресе и ханаки стоят на одной оси друг напротив друга через улицу — ансамбль «кош».",
+      "en": "The portals of the madrasa and the khanaqah face each other across the street on one axis — a 'qosh' ensemble."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 103",
+     "text": {
+      "kk": "Қасбеттегі арка-тауашаларда дүкендер болған.",
+      "ru": "В арочных нишах фасада располагались лавки.",
+      "en": "Shops occupied the arched niches of the facade."
+     }
+    },
+    {
+     "status": "hypothesis",
+     "source": "S16",
+     "page": "с. 101–102",
+     "text": {
+      "kk": "Атауы даулы: хана, ерте медресе немесе сарай. Күмбез бен биіктік — болжам.",
+      "ru": "Назначение спорно: ханака, раннее медресе или дворец. Купол и высота — гипотеза.",
+      "en": "Its purpose is debated: khanaqah, early madrasa or palace. Dome and height are hypothetical."
+     }
+    }
+   ]
+  },
+  "madrasa": {
+   "period": "1515",
+   "facts": [
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 110–111, рис. 14",
+     "text": {
+      "kk": "Жоспары 31,5×28 м, аула 11,7×8,5 м; 1,2 м цокольге 3,3×4,5 м баспалдақ көтеріледі.",
+      "ru": "План 31,5×28 м, двор 11,7×8,5 м; на цоколь 1,2 м ведёт лестница 3,3×4,5 м.",
+      "en": "Plan 31.5×28 m, courtyard 11.7×8.5 m; a 3.3×4.5 m staircase rises to a 1.2 m plinth."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 110",
+     "text": {
+      "kk": "Мұнара діңгегінің диаметрі 3,3 м, іргетасы еденнен 3 м төмен; кірпіш 23–25×23–25×5–6 см.",
+      "ru": "Ствол минарета Ø3,3 м, фундамент на 3 м ниже пола; кирпич 23–25×23–25×5–6 см.",
+      "en": "Minaret shaft 3.3 m across, foundation 3 m below the floor; bricks 23–25×23–25×5–6 cm."
+     }
+    },
+    {
+     "status": "text",
+     "source": "V",
+     "page": "с. 160–161",
+     "text": {
+      "kk": "Уасыфи бойынша медресе 1515 жылы салынып біткен; мұнаралар 1867 және 1878 жылдары құлаған.",
+      "ru": "По Васифи, медресе достроено в 1515 г.; минареты рухнули в 1867 и 1878 гг.",
+      "en": "According to Vasifi the madrasa was completed in 1515; the minarets collapsed in 1867 and 1878."
+     }
+    },
+    {
+     "status": "text",
+     "source": "L1870",
+     "page": "с. 12–15",
+     "text": {
+      "kk": "1867 жылы Лерх «7 сажын» (~15 м) мұнараны көрген; модельдегі 15 м осыдан. Бұл мұнара екені — болжам.",
+      "ru": "В 1867 г. Лерх видел «башню в 7 саженей» (~15 м); отсюда 15 м в модели. Что это минарет — гипотеза.",
+      "en": "In 1867 Lerkh saw a 'tower of 7 sazhen' (~15 m); the model uses 15 m. That it was a minaret is a hypothesis."
+     }
+    }
+   ]
+  },
+  "mosque": {
+   "period": "XIV",
+   "facts": [
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 96–99",
+     "text": {
+      "kk": "Өлшемі 31×34 м, аула 15,3×17,8 м; қабырға қалыңдығы 1,4 м, пахса платформасында.",
+      "ru": "Размер 31×34 м, двор 15,3×17,8 м; стены толщиной 1,4 м на пахсовой платформе.",
+      "en": "31×34 m, courtyard 15.3×17.8 m; walls 1.4 m thick on a rammed-earth platform."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 98–99, рис. 3",
+     "text": {
+      "kk": "Михраб бөлігі 31×12 м: 5 неф, 2 қатар бағана (1,15 м), ортасында 6×6 м зал.",
+      "ru": "Михрабная часть 31×12 м: 5 нефов, 2 ряда столбов (1,15 м), в центре зал 6×6 м.",
+      "en": "Mihrab hall 31×12 m: 5 naves, 2 rows of 1.15 m pillars, a 6×6 m central bay."
+     }
+    },
+    {
+     "status": "hypothesis",
+     "source": "S16",
+     "page": "с. 99, рис. 5",
+     "text": {
+      "kk": "Орталық күмбез Ø6 м және 8 кіші күмбез Ø3 м — Смагуловтың реконструкция нұсқасы.",
+      "ru": "Центральный купол Ø6 м и 8 малых Ø3 м — вариант реконструкции Смагулова.",
+      "en": "A central 6 m dome and eight 3 m domes — Smagulov's reconstruction variant."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 96, 100",
+     "text": {
+      "kk": "Кейінгі кезеңде мешіт ішінде қыш шеберханасы: екі қабатты пеш Ø2,0 м.",
+      "ru": "Позже в здании работала гончарная мастерская: двухъярусная печь Ø2,0 м.",
+      "en": "Later a pottery workshop worked inside: a two-tier kiln 2.0 m across."
+     }
+    }
+   ]
+  },
+  "houses": {
+   "period": "XV–XVI",
+   "facts": [
+    {
+     "status": "excavated",
+     "source": "R09p",
+     "page": "",
+     "text": {
+      "kk": "Шикі кірпіш 32×20×7 см; едені күйдірілген кірпіштен (27×26×7); бөлмелер 3,6×2,8 және 5,8×3,6 м; гипс сәндігі бар камин.",
+      "ru": "Сырец 32×20×7 см; пол из жжёного кирпича (27×26×7); комнаты 3,6×2,8 и 5,8×3,6 м; камин с гипсовым декором.",
+      "en": "Mud brick 32×20×7 cm; floor of baked brick (27×26×7); rooms 3.6×2.8 and 5.8×3.6 m; a fireplace with gypsum decoration."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "R09p",
+     "page": "",
+     "text": {
+      "kk": "Төбеден қалған «қамыс шірінділері» табылған — төбе ағаш пен қамыстан болған.",
+      "ru": "Найден «камышовый тлен от перекрытия» — кровля была из дерева и камыша.",
+      "en": "'Reed decay from the roof' was found — the roof was of timber and reeds."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 103–104",
+     "text": {
+      "kk": "Сәкі (суфа) еденнен 20–40 см биік; кіреберісте ташнау.",
+      "ru": "Суфа выше пола на 20–40 см; у входа ташнау.",
+      "en": "The sufa platform is 20–40 cm above the floor; a tashnau washing spot by the entrance."
+     }
+    },
+    {
+     "status": "hypothesis",
+     "source": "AUTH",
+     "page": "",
+     "text": {
+      "kk": "Үйлердің биіктігі мен көшедегі нақты орналасуы — болжам.",
+      "ru": "Высота домов и точное размещение на улице — гипотеза.",
+      "en": "House heights and exact street layout are hypothetical."
+     }
+    }
+   ]
+  },
+  "kariz": {
+   "period": "XIV–XVIII",
+   "facts": [
+    {
+     "status": "excavated",
+     "source": "SD08",
+     "page": "§4.2",
+     "text": {
+      "kk": "Құдықтар ~15 м сайын; аузы 0,8–1 м; үйінді Ø ~6 м, биіктігі 1 м дейін; тереңдігі 3–4 м.",
+      "ru": "Колодцы через ~15 м; устье 0,8–1 м; отвал Ø~6 м высотой до 1 м; глубина 3–4 м.",
+      "en": "Wells about every 15 m; mouth 0.8–1 m; spoil ring ~6 m across and up to 1 m high; 3–4 m deep."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "SD08",
+     "page": "§3–4",
+     "text": {
+      "kk": "Желілердің жартысынан көбінің қасында ашық арық бар.",
+      "ru": "У более чем половины линий есть параллельный открытый канал.",
+      "en": "More than half of the lines have a parallel open channel."
+     }
+    },
+    {
+     "status": "text",
+     "source": "V",
+     "page": "",
+     "text": {
+      "kk": "Уасыфи: шығырларды өгіздер айналдырған.",
+      "ru": "Васифи: чигири приводились в движение быками.",
+      "en": "Vasifi: the water wheels were turned by oxen."
+     }
+    },
+    {
+     "status": "hypothesis",
+     "source": "S08",
+     "page": "",
+     "text": {
+      "kk": "Ғалымдар келіспейді: Смағұлов — кәріз жер асты галереялары (туннельдер); Sala мен Deom — қазылған 10-нан астам құдықта галерея (туннель) жоқ.",
+      "ru": "Учёные расходятся: Смагулов — кяриз это подземные галереи (туннели); Sala и Deom — в 10+ раскопанных колодцах галерей (туннелей) нет.",
+      "en": "Scholars disagree: Smagulov — the karez were underground galleries (tunnels); Sala and Deom — no gallery (tunnel) in 10+ excavated wells."
+     }
+    }
+   ]
+  },
+  "aul": {
+   "period": "1509",
+   "facts": [
+    {
+     "status": "text",
+     "source": "RZ",
+     "page": "с. 140",
+     "text": {
+      "kk": "Ор «қазақтардың кіруіне кедергі» — 1509 жылы қазақтар Сауран маңында болған.",
+      "ru": "Ров «препятствует казахам войти» — в 1509 г. казахи были у Саурана.",
+      "en": "The moat 'prevents the Kazakhs from entering' — in 1509 Kazakhs were near Sauran."
+     }
+    },
+    {
+     "status": "text",
+     "source": "RZ",
+     "page": "с. 94",
+     "text": {
+      "kk": "Үйлері «арба пішінінде, үлкен дөңгелектерге қойылған… түйелер мен аттар тасиды».",
+      "ru": "Жилища «в форме арб, поставлены на большие колёса… их перевозят верблюды и лошади».",
+      "en": "Dwellings 'shaped like carts, set on large wheels… moved by camels and horses'."
+     }
+    },
+    {
+     "status": "text",
+     "source": "M81",
+     "page": "с. 39–41",
+     "text": {
+      "kk": "Киіз үй құру реті: есік жақтауы → кереге → бақанмен шаңырақ → уықтар → басқұр → есік → туырлық → үзік → түндік.",
+      "ru": "Порядок сборки юрты: дверная рама → кереге → шаңырақ на бақане → уыки → басқұр → дверь → туырлық → үзік → түндік.",
+      "en": "Yurt assembly order: door frame → lattice walls → crown on a pole → roof poles → band → door → wall felts → roof felts → top felt."
+     }
+    },
+    {
+     "status": "hypothesis",
+     "source": "AUTH",
+     "page": "",
+     "text": {
+      "kk": "Ауылдың дәл осы жерде тұрғаны — болжам.",
+      "ru": "Что аул стоял именно здесь — гипотеза.",
+      "en": "That the camp stood exactly here is a hypothesis."
+     }
+    }
+   ]
+  },
+  "nature": {
+   "period": "1509",
+   "facts": [
+    {
+     "status": "text",
+     "source": "RZ",
+     "page": "с. 140",
+     "text": {
+      "kk": "Наурыздың ортасы: «ашық, тегіс дала», ауа «жеңіл, сергек»; айналада киіктер.",
+      "ru": "Середина марта: «открытая, ровная степь», воздух «светлый, бодрящий»; вокруг дикие козы.",
+      "en": "Mid-March: \"an open, level steppe\", the air \"light and bracing\"; wild goats around."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "SD08",
+     "page": "§2.1–2.2",
+     "text": {
+      "kk": "Жазық аллювий жазығы; солтүстік-шығыста Қаратау; қала маңында маусымдық батпақтар.",
+      "ru": "Плоская аллювиальная равнина; на С–СВ Каратау; у города сезонные болота.",
+      "en": "A flat alluvial plain; the Karatau to the N–NE; seasonal marshes near the city."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "SH21",
+     "page": "",
+     "text": {
+      "kk": "Малдың сүйектері: қой > ірі қара > жылқы; екі өркешті түйе 2–3%.",
+      "ru": "Кости животных: овцы > КРС > лошади; двугорбый верблюд 2–3%.",
+      "en": "Animal bones: sheep > cattle > horses; Bactrian camel 2–3%."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "SD08",
+     "page": "§5.1",
+     "text": {
+      "kk": "Егістік ~1 га, биік қорғанмен қоршалған, 5+5 жал; дақылдың түрі белгісіз.",
+      "ru": "Поля ~1 га, высокие валы, 5+5 гряд; культура не установлена.",
+      "en": "Fields of ~1 ha with high banks and 5+5 ridges; the crop is unknown."
+     }
+    }
+   ]
+  },
+  "city": {
+   "period": "XV–XVI",
+   "facts": [
+    {
+     "status": "excavated",
+     "source": "AS",
+     "page": "",
+     "text": {
+      "kk": "Қабырға ішіндегі қала сопақ пішінді, ≈850 × 660 м, ауданы шамамен 44 гектар (44 га); қабырғаның периметрі ≈2360 м; 7 мұнара.",
+      "ru": "Город в стенах овальный, ≈850 × 660 м, площадь около 44 гектаров (44 га); периметр стены ≈2360 м; 7 башен.",
+      "en": "The walled city is oval, ≈850 × 660 m, covering about 44 hectares (44 ha); wall perimeter ≈2,360 m; 7 towers."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 94",
+     "text": {
+      "kk": "Қала ішінде орталық алаңнан басқа, кварталдық тұрғын үйлер мен тар көшелер болған. Қабырғадан тыс — шамамен 4 км² тұтас және қонысты құрылыс.",
+      "ru": "Внутри стен — квартальная жилая застройка и узкие улочки; за стенами — около 4 км² сплошной и усадебной застройки.",
+      "en": "Inside the walls were residential quarters with narrow lanes; outside, about 4 km² of dense and estate building."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "B09",
+     "page": "",
+     "text": {
+      "kk": "Қаладан 1,4–1,6 км радиуста ≈350 қоныс (аэрофото): үй мен қоршалған учаске (≈1 га, кішілері 0,5 га) — бақша, бау-бақ, жүзімдік, дәнді дақылдар. Түрлері көрсетілмеген.",
+      "ru": "В радиусе 1,4–1,6 км — ≈350 усадеб (по аэрофото): дом и огороженный участок (≈1 га, мелкие 0,5 га) — бахчи, сады, виноградники, зерновые. Виды культур не указаны.",
+      "en": "Within 1.4–1.6 km, ≈350 estates (from aerial photos): a house and a walled plot (≈1 ha, small ones 0.5 ha) with melon fields, orchards, vineyards and grain. Species are not specified."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "",
+     "text": {
+      "kk": "Жарияланған қазбаларда қалада хауз (су қоймасы) табылмаған; су мешіт ауласындағы құдықтан және кәріздерден алынған.",
+      "ru": "В опубликованных раскопках хауз (водоём) в городе не найден; вода — из колодца во дворе мечети и из кяризов.",
+      "en": "No hauz (pool) has been found in the published excavations; water came from the mosque-courtyard well and the karez."
+     }
+    },
+    {
+     "status": "hypothesis",
+     "source": "S16",
+     "page": "с. 103",
+     "text": {
+      "kk": "Керуен-сарай қазбада табылмаған — бар болғаны болжам ғана. Хана қасбетінде дүкендер болған.",
+      "ru": "Караван-сарай раскопками не найден — это лишь гипотеза. На фасаде ханаки были лавки.",
+      "en": "No caravanserai has been excavated — it is only a hypothesis. There were shops on the khanaka façade."
+     }
+    },
+    {
+     "status": "text",
+     "source": "B09",
+     "page": "",
+     "text": {
+      "kk": "Мақдисидің «жеті қабырғасы» — моңғолға дейінгі Сауранға (Қаратөбе) қатысты, XVI ғасырдағы қалаға емес.",
+      "ru": "«Семь стен» у Макдиси относятся к домонгольскому Саурану (Каратобе), а не к городу XVI века.",
+      "en": "Maqdisi's \"seven walls\" refer to pre-Mongol Sauran (Karatobe), not to the 16th-century city."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 94",
+     "text": {
+      "kk": "Орталық алаң (Регистан) шамамен 100 × 50 м, күйдірілген кірпішпен төселген. Қақпадан алаңға дейін 200 м; көше 10 м-ге дейін, алаң маңында 16–18 м.",
+      "ru": "Центральная площадь (Регистан) около 100 × 50 м, вымощена жжёным кирпичом. От ворот до площади 200 м; улица шириной до 10 м, у площади 16–18 м.",
+      "en": "The central square (Registan) is about 100 × 50 m, paved with baked brick. The gate is 200 m from the square; the street is up to 10 m wide, 16–18 m near the square."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "R09p",
+     "page": "",
+     "text": {
+      "kk": "Тұрғын үйлердің төбесі ағаш арқалық пен қамыстан болған — қазбада «қамыс шірінділері» табылған; күйдірілген черепица табылмаған.",
+      "ru": "Кровли жилых домов были из деревянных балок и камыша — в раскопе найден «камышовый тлен»; черепица не найдена.",
+      "en": "House roofs were of timber beams and reeds — \"reed decay\" was found; no roof tiles were found."
+     }
+    }
+   ]
+  },
+  "bazaar": {
+   "period": "XV–XVI",
+   "facts": [
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 94",
+     "text": {
+      "kk": "Регистан алаңы ≈100 × 50 м, күйдірілген кірпішпен төселген.",
+      "ru": "Площадь Регистан ≈100 × 50 м, вымощена жжёным кирпичом.",
+      "en": "The Registan square, ≈100 × 50 m, was paved with baked brick."
+     }
+    },
+    {
+     "status": "excavated",
+     "source": "S16",
+     "page": "с. 103",
+     "text": {
+      "kk": "Хана қасбетінде аркалы тауашалардағы дүкендер (6–8, 38–40-бөлмелер).",
+      "ru": "Лавки в арочных нишах фасада ханаки (помещения 6–8, 38–40).",
+      "en": "Shops in the arched niches of the khanaka facade (rooms 6–8, 38–40)."
+     }
+    },
+    {
+     "status": "hypothesis",
+     "source": "AUTH",
+     "page": "",
+     "text": {
+      "kk": "Алаң ортасындағы сөрелер қатары мен түйелер — біздің болжам: олардың орны туралы дерек жоқ.",
+      "ru": "Ряды лавок посреди площади и верблюды — наша гипотеза: данных об их месте нет.",
+      "en": "The rows of stalls in the middle of the square and the camels are our hypothesis: there is no data on their location."
+     }
+    }
+   ]
+  }
+ }
+}

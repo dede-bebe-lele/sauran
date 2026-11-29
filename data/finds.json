@@ -1,0 +1,415 @@
+{
+ "_meta": {
+  "made": "2026-11-27",
+  "rules": "Только факты из источников; null = в источниках нет. Фото — только со свободной лицензией; иначе ссылка report_url на оригинал. Подробности: sources/FINDS_NOTES.md",
+  "extra_sources": {
+   "R05a": {
+    "cite": "Байпаков К.М., Ержигитова А.А., Бейсебаев А.И., Железчиков Б.Ф., Смагулов Е.А., Туякбаев М.К., Талеев Д.А. Исследования городища средневекового Саурана // Отчёт об археологических исследованиях по Гос. программе «Культурное наследие» в 2005 году. Алматы, 2005. С. 304–307",
+    "url": "https://archaeology.kz/ru/expeditions/705-issledovaniya-gorodisha-srednevekovogo-saurana"
+   },
+   "R05g": {
+    "cite": "Елеуов М.Е., Калиев С.К., Акымбек Е.Ш. Раскоп на северо-восточном въезде средневекового городища Сауран // Отчёт… «Культурное наследие» в 2005 году. Алматы, 2005. С. 257",
+    "url": "https://archaeology.kz/ru/expeditions/685-raskop-na-severo-vostochnom-vezde-srednevekovogo-gorodisha-sauran"
+   },
+   "R07k": {
+    "cite": "Ержигитова А.А. Продолжение исследования архитектурного ансамбля Сауранского Регистана // Отчёт… «Культурное наследие» в 2007 году. Алматы, 2008",
+    "url": "https://archaeology.kz/ru/expeditions/858-prodolzhenie-issledovaniya-arhitekturnogo-ansamblya-sauranskogo-registana"
+   },
+   "ASM": {
+    "cite": "Национальный историко-культурный музей-заповедник «Әзірет Сұлтан». Серьги, XIII–XV вв. (веб-страница, 25.11.2022)",
+    "url": "https://azretsultan.kz/rus/sergi-hiii-hv-vv/"
+   }
+  }
+ },
+ "coins": {
+  "year": "2005",
+  "where": {
+   "kk": "1-қазба, Регистандағы Жұма мешіт: орталық күмбезді (михраб) залдың шығыс бөлігіндегі кірпіш еден астындағы шағын шұңқыр",
+   "ru": "Раскоп 1, Жума-мечеть на Регистане: ямка под кирпичным полом в восточной части центрального купольного (михрабного) зала",
+   "en": "Excavation 1, Friday mosque on the Registan: a small pit under the brick floor in the east part of the central domed (mihrab) hall"
+  },
+  "who": "Туркестанская археологическая экспедиция: Байпаков К.М., Ержигитова А.А., Смагулов Е.А., Туякбаев М.К. и др. (отчёт R05a); публикация клада — Бурнашева Р.З., Смагулов Е.А., Туякбаев М.К. «Клады и монеты Туркестана», 2006, с. 61–66, 181, фото 19",
+  "kept": null,
+  "source": "S16",
+  "page": "с. 96; рис. 4 на с. 97",
+  "also": [
+   "R05a (веб-версия, рис. 2)",
+   "R06m, прим. 5"
+  ],
+  "report_url": "https://archaeology.kz/ru/expeditions/705-issledovaniya-gorodisha-srednevekovogo-saurana",
+  "report_caption": "R05a: «двенадцать маленьких тряпичных узелков с монетками (рис. 2)». Фото клада опубликовано в S16, рис. 4 «Монетки в узелках из клада под полом мечети. XVI в.» — https://cyberleninka.ru/article/n/zastroyka-tsentralnoy-ploschadi-goroda-sauran-xiv-xvi-vv. На странице archaeology.kz — только текст и заставка; рисунки печатного отчёта онлайн не опубликованы.",
+  "photo": null,
+  "fact": {
+   "kk": "XVI ғасырдың ұсақ мыс теңгелері салынған он екі шүберек түйін еден астына жасырылған. Кейін еденді бұзғанда қазынаны ешкім байқамаған. Әр түйінде кемінде 7 теңге бар.",
+   "ru": "Двенадцать тряпичных узелков с мелкими медными монетами XVI в. спрятали под пол. Позже пол разобрали, но клад не заметили. В каждом узелке — не меньше 7 монет.",
+   "en": "Twelve cloth bundles of tiny 16th-century copper coins were hidden under the floor. Later the floor was dismantled, but no one noticed the hoard. Each bundle holds at least 7 coins."
+  }
+ },
+ "bowl": {
+  "year": "2005–2006",
+  "where": {
+   "kk": "1-қазба, Жұма мешіт: мешіттің оңтүстік-батыс бұрышындағы күл үйіндісі — қыш шеберханасының қоқыс орны",
+   "ru": "Раскоп 1, Жума-мечеть: зольник — свалка гончарной мастерской — в юго-западном углу мечети",
+   "en": "Excavation 1, Friday mosque: the ash dump of the pottery workshop in the south-west corner of the mosque"
+  },
+  "who": "Ержигитова А.А., Смагулов Е.А., Туякбаев М.К. (Туркестанская археологическая экспедиция)",
+  "kept": null,
+  "source": "R06m",
+  "page": "веб-версия, без страниц; см. также S16, с. 96, 100",
+  "also": [
+   "R07k (2007): чаши XVI–XVII вв. с росписью синим и голубым по белому — из худжр к северу от мечети"
+  ],
+  "report_url": "https://archaeology.kz/ru/expeditions/768-zhuma-mechet-na-registane-saurana",
+  "report_caption": "На странице archaeology.kz — только текст и заставка; рисунки печатного отчёта онлайн не опубликованы.",
+  "photo": null,
+  "fact": {
+   "kk": "Кейін мешіт орнында қыш шеберханасы жұмыс істеген. Оның қоқысындағы пеште «жабысып қалған» ақау сынықтарға қарағанда, басты тауар сырлы өрнекті тостағандар болған.",
+   "ru": "Позже в мечети работала гончарная мастерская. По браку из её свалки — обломкам, «спёкшимся» в печи, — видно: главным товаром были расписные поливные чаши.",
+   "en": "Later a pottery workshop worked inside the mosque. Kiln wasters from its dump — fragments fused together in firing — show that its main product was painted glazed bowls."
+  }
+ },
+ "karkhana": {
+  "year": null,
+  "year_note": {
+   "kk": "3-нысан 2004–2010 жылдары қазылған; тигельдердің табылған жылы мақалада көрсетілмеген",
+   "ru": "объект 3 раскапывали в 2004–2010 гг.; год находки тиглей в статье не указан",
+   "en": "object 3 was excavated in 2004–2010; the year of the crucible finds is not given"
+  },
+  "where": {
+   "kk": "3-қазба (3-нысан — мешіттің солтүстігіндегі хана немесе ерте медресе): алғашқы құрылыс деңгейі (СГ1), әсіресе ауланың ашық бөлігі",
+   "ru": "Раскоп 3 (объект 3 — ханака или раннее медресе к северу от мечети): уровень первоначального горизонта (СГ1), особенно в открытой части двора",
+   "en": "Excavation 3 (object 3 — khanaka or early madrasa north of the mosque): original building level (SG1), especially the open part of the courtyard"
+  },
+  "who": "Смагулов Е.А., Ержигитова А.А., Лушпенко О.Н. (Туркестанская археологическая экспедиция)",
+  "kept": null,
+  "source": "S16",
+  "page": "с. 106, рис. 11: 3 (кархана — с. 102, 105, 109)",
+  "report_url": "https://cyberleninka.ru/article/n/zastroyka-tsentralnoy-ploschadi-goroda-sauran-xiv-xvi-vv",
+  "report_caption": "S16, рис. 11 «Некоторые находки из помещений ханаки»: 3 — фрагменты медеплавильных тиглей (с. 106)",
+  "photo": null,
+  "fact": {
+   "kk": "Тигельдер — диаметрі 6–7 см, биіктігі шамамен 15 см дөңгелек «стақандар». Пеште балқыған саз сыр сияқты олардың қабырғасынан тамшылап аққан.",
+   "ru": "Тигли — круглые «стаканы» диаметром 6–7 см и высотой около 15 см. Глина оплавилась в горне и, как глазурь, стекала каплями по их стенкам.",
+   "en": "The crucibles are round 'cups' 6–7 cm across and about 15 cm tall. Clay melted in the furnace and ran down their walls in drops, like glaze."
+  }
+ },
+ "tile_frag": {
+  "year": null,
+  "year_note": {
+   "kk": "кіреберіс кешенін тазалау 2004 жылы басталған (S16, 101-б.); плиткалардың табылған жылы көрсетілмеген",
+   "ru": "расчистка входного комплекса начата в 2004 г. (S16, с. 101); год находки плиток не указан",
+   "en": "clearing of the entrance complex began in 2004 (S16, p. 101); the year the tiles were found is not given"
+  },
+  "where": {
+   "kk": "3-қазба: хананың (3-нысан) оңтүстік-шығыс қасбетіндегі кіреберіс порталы",
+   "ru": "Раскоп 3: входной портал ханаки (объект 3) на юго-восточном фасаде",
+   "en": "Excavation 3: the entrance portal of the khanaka (object 3) on the south-east façade"
+  },
+  "who": "Туркестанская археологическая экспедиция (Смагулов Е.А., Ержигитова А.А., Лушпенко О.Н.)",
+  "kept": null,
+  "source": "S16",
+  "page": "с. 102; рис. 7 на с. 101",
+  "also": [
+   "R09k: портал «в стиле конца XIV–XV вв.»"
+  ],
+  "report_url": "https://cyberleninka.ru/article/n/zastroyka-tsentralnoy-ploschadi-goroda-sauran-xiv-xvi-vv",
+  "report_caption": "S16, рис. 7 «Облицовочные глазурованные плитки оформления портала ханаки»",
+  "photo": null,
+  "fact": {
+   "kk": "Кең айваны бар аласа хана порталы сол дәуір стилімен көп түсті сырлы қаптамалардың «тұтас кілемімен» көмкерілген.",
+   "ru": "Невысокий портал ханаки с широким айваном, по стилю эпохи, был покрыт «сплошным ковром» многоцветных глазурованных облицовок.",
+   "en": "The low khanaka portal with a wide iwan was covered, in the style of its time, with a 'solid carpet' of polychrome glazed tiles."
+  }
+ },
+ "asyk": {
+  "year": null,
+  "where": null,
+  "who": null,
+  "kept": null,
+  "source": "SH21m",
+  "page": "с. 148–169 — речь о Зевакинском могильнике (Восточный Казахстан), не о Сауране",
+  "report_url": null,
+  "report_caption": null,
+  "photo": null,
+  "fact": null,
+  "problem": {
+   "kk": "Қазіргі дереккөз (Арсланова 1969, Макарова арқылы) Сауранға емес, Шығыс Қазақстандағы Зевакино қорымына қатысты. Сауранда асық табылғаны туралы дерек папкада жоқ.",
+   "ru": "Нынешний источник (Арсланова 1969, по Макаровой) говорит о Зевакинском могильнике в Восточном Казахстане, а не о Сауране. Находок асыков в Сауране в источниках папки нет.",
+   "en": "The current source (Arslanova 1969, via Makarova) is about the Zevakino burial ground in East Kazakhstan, not Sauran. No source in the folder reports asyks from Sauran."
+  },
+  "replace_with": {
+   "id": "earring",
+   "name": {
+    "kk": "Сырға",
+    "ru": "Серьга",
+    "en": "Earring"
+   },
+   "year": null,
+   "year_note": {
+    "kk": "музей қорына 2000 жылы түскен; табылған жылы мен қазбасы көрсетілмеген",
+    "ru": "поступила в фонд музея в 2000 г.; год и раскоп находки не указаны",
+    "en": "entered the museum collection in 2000; year and excavation unit not stated"
+   },
+   "where": {
+    "kk": "Сауран қалашығы (қазба көрсетілмеген)",
+    "ru": "Городище Сауран (раскоп не указан)",
+    "en": "Sauran site (excavation unit not stated)"
+   },
+   "who": null,
+   "kept": {
+    "kk": "«Әзірет Сұлтан» ұлттық тарихи-мәдени қорық-музейінің қоры, Түркістан",
+    "ru": "Фонд Национального историко-культурного музея-заповедника «Әзірет Сұлтан», Туркестан",
+    "en": "Collection of the Azret Sultan National Historical and Cultural Museum-Reserve, Turkestan"
+   },
+   "source": "ASM",
+   "page": "веб-страница «Серьги, XIII–XV вв.», 25.11.2022",
+   "report_url": "https://azretsultan.kz/rus/sergi-hiii-hv-vv/",
+   "report_caption": "Фото экспоната на странице музея",
+   "photo": {
+    "file": "photos/finds/earring.jpg",
+    "author": "Национальный историко-культурный музей-заповедник «Әзірет Сұлтан»",
+    "license": "CC BY 4.0 (заявлено в подвале сайта azretsultan.kz)",
+    "url": "https://azretsultan.kz/rus/sergi-hiii-hv-vv/",
+    "direct_url": "https://azretsultan.kz/rus/wp-content/uploads/2023/12/Bez-imeni-1-300x225.jpg",
+    "note": "только 300 px; лицензия — общая надпись в подвале сайта, без ссылки; лучше подтвердить у музея"
+   },
+   "fact": {
+    "kk": "Сұрақ белгісі пішінді сырға, биіктігі 3 см, салмағы 1,11 г, XIII–XV ғғ. Мұндай сырғаларды «қыпшақ сырғалары» деп атайды және көшпелі қыпшақтармен байланыстырады.",
+    "ru": "Серьга в форме вопросительного знака, высота 3 см, вес 1,11 г, XIII–XV вв. Такие серьги называют «кипчакскими» и связывают с кочевниками-кипчаками.",
+    "en": "A question-mark-shaped earring, 3 cm tall, 1.11 g, 13th–15th c. This type is called 'Kipchak' and is linked to the nomadic Kipchaks."
+   }
+  }
+ },
+ "kulpytas": {
+  "year": "2004",
+  "where": {
+   "kk": "2004 жылғы 2-қазба: солтүстік-шығыс қақпадан 800 м солтүстікке қарай бір бөлмелі құрылыс («қоныс үй»); батыс қабырға жанындағы ошақ, еденнің екінші деңгейі",
+   "ru": "Раскоп 2 сезона 2004 г.: однокамерная постройка («усадьба») в 800 м к северу от северо-восточных ворот; очаг у западной стены, второй уровень пола",
+   "en": "2004 excavation 2: a one-room building (the 'estate') 800 m north of the north-east gate; a hearth by the west wall, second floor level"
+  },
+  "who": "Бейсебаев А.И., Шербаев Р.К.",
+  "kept": null,
+  "source": "R04",
+  "page": "веб-версия, без страниц (печатн.: Отчёт… «Культурное наследие-2004». Алматы: Credo, 2005)",
+  "report_url": "https://archaeology.kz/ru/expeditions/619-otchet-ob-arheologicheskih-issledovaniyah-na-gorodishe-sauran",
+  "report_caption": "На странице archaeology.kz — только текст и заставка; рисунки печатного отчёта онлайн не опубликованы.",
+  "photo": null,
+  "fact": {
+   "kk": "Ошақ күлінен ою-өрнекті құлпытас сынығы табылды, екінші сынықта жалынға ұқсас бейне бар. Бұл кейін мазарға айналған үй ме, әлде кейін адам тұрған мазар ма — белгісіз.",
+   "ru": "В золе очага лежал обломок кулпытаса с резным орнаментом, на другом — рисунок, похожий на языки пламени. Неясно, дом ли это, ставший мазаром, или мазар, где потом жили.",
+   "en": "A kulpytas fragment with carved ornament lay in the hearth ash; another shows something like flames. It is unclear whether this was a house later made a mazar, or a mazar later lived in."
+  }
+ },
+ "stamp_plaster": {
+  "year": "2004",
+  "where": {
+   "kk": "Сол құрылыс (солтүстік-шығыс қақпадан 800 м солтүстікте): еденнің үшінші деңгейі, оңтүстік-батыс бөлігі, шамамен 1 м² алаң",
+   "ru": "Та же постройка в 800 м к северу от северо-восточных ворот: третий уровень пола, юго-западная часть, участок около 1 м²",
+   "en": "The same building 800 m north of the north-east gate: third floor level, south-west part, an area of about 1 m²"
+  },
+  "who": "Бейсебаев А.И., Шербаев Р.К.",
+  "kept": null,
+  "source": "R04",
+  "page": "веб-версия, без страниц",
+  "report_url": "https://archaeology.kz/ru/expeditions/619-otchet-ob-arheologicheskih-issledovaniyah-na-gorodishe-sauran",
+  "report_caption": "На странице archaeology.kz — только текст и заставка; рисунки печатного отчёта онлайн не опубликованы.",
+  "photo": null,
+  "fact": {
+   "kk": "Көлемі 10–15 см, қалыңдығы 4–5 см сылақ сынықтары еденге батып қалған. Оларда штампталған геометриялық сызықты өрнек бар.",
+   "ru": "Обломки штукатурки 10–15 см толщиной 4–5 см вдавились в пол. На них — штампованный геометрический линейный узор.",
+   "en": "Plaster fragments 10–15 cm across and 4–5 cm thick were pressed into the floor. They bear a stamped geometric linear pattern."
+  }
+ },
+ "mudbrick": {
+  "year": "2009",
+  "where": {
+   "kk": "4-қазба (медресенің оңтүстігі, орталық алаңның оңтүстік-батыс жиегі): екінші құрылыс деңгейіндегі 2-бөлме",
+   "ru": "Раскоп 4 (к югу от медресе, у юго-западного края центральной площади): помещение 2 второго строительного горизонта",
+   "en": "Excavation 4 (south of the madrasa, at the south-west edge of the central square): room 2 of the second building level"
+  },
+  "who": "Шохаев Х., Акылбек С.Ш.",
+  "kept": null,
+  "source": "R09p",
+  "page": "веб-версия, без страниц",
+  "report_url": "https://archaeology.kz/ru/expeditions/1003-otchet-ob-arheologicheskih-issledovaniyah-na-raskope-4-gorodisha-sauran-v-2009-godu",
+  "report_caption": "На странице archaeology.kz — только текст и заставка; рисунки печатного отчёта онлайн не опубликованы. Рис. 4 печатного отчёта — помещение 2.",
+  "photo": {
+   "file": "photos/finds/mudbrick.jpg",
+   "author": "Yakov Fedorov",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sauran_2.jpg",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sauran_2.jpg/960px-Sauran_2.jpg",
+   "is_context": true,
+   "caption": {
+    "kk": "Сауранның қала қабырғасындағы шикі кірпіш қалау (2018). Бұл табылған заттың өзі емес; тегіс бөлігі қазіргі консервация болуы мүмкін.",
+    "ru": "Сырцовая кладка в городской стене Саурана (2018). Это не сама находка; ровный участок, возможно, — современная консервация.",
+    "en": "Mud-brick masonry in the Sauran city wall (2018). Not the find itself; the even patch may be modern conservation."
+   }
+  },
+  "fact": {
+   "kk": "Бөлме қабырғалары 32 × 20 × 7 см шикі кірпіштен және 18 × 20 × 7 см жартылай кірпіштен қаланып, гипспен сыланған. Көрші бөлмеде гипс өрнекті камин болған.",
+   "ru": "Стены комнаты сложены из сырца 32 × 20 × 7 см и половинок 18 × 20 × 7 см и обмазаны гипсом. В соседней комнате был камин с гипсовым декором.",
+   "en": "The room's walls were built of 32 × 20 × 7 cm mud bricks and 18 × 20 × 7 cm halves and coated with gypsum. The next room had a fireplace with gypsum decoration."
+  }
+ },
+ "khum": {
+  "year": "2004",
+  "where": {
+   "kk": "2004 жылғы 1-қазба: солтүстік-шығыс қақпадан 210 м жердегі, басты көшенің сол жағындағы төбе (алтыбұрышты бөлмелері бар ғимарат)",
+   "ru": "Раскоп 1 сезона 2004 г.: холм в 210 м от северо-восточных ворот, слева от главной улицы (здание с шестиугольными помещениями)",
+   "en": "2004 excavation 1: a mound 210 m from the north-east gate, left of the main street (a building with hexagonal rooms)"
+  },
+  "who": "Бейсебаев А.И., Шербаев Р.К.",
+  "kept": null,
+  "source": "R04",
+  "page": "веб-версия, без страниц",
+  "report_url": "https://archaeology.kz/ru/expeditions/619-otchet-ob-arheologicheskih-issledovaniyah-na-gorodishe-sauran",
+  "report_caption": "На странице archaeology.kz — только текст и заставка; рисунки печатного отчёта онлайн не опубликованы.",
+  "photo": null,
+  "fix": "В parts.json размер «выс. ~1 м» источником не подтверждён — найдены только фрагменты; заменить на «—».",
+  "fact": {
+   "kk": "Сырсыз хұмдардың, құмыралар мен көзелердің тек сынықтары табылған. Оларды ернеу тұсындағы сызылған көлденең сызықтар мен арасындағы толқынды сызықтар әшекейлеген.",
+   "ru": "Найдены только обломки неполивных хумов, горшков и кувшинов. Их украшали прочерченные горизонтальные линии у венчика и волнистые линии между ними.",
+   "en": "Only fragments of unglazed khums, pots and jugs were found. They were decorated with incised horizontal lines near the rim and wavy lines between them."
+  }
+ },
+ "bridge": {
+  "year": "2006",
+  "where": {
+   "kk": "Солтүстік-шығыс (Солтүстік) кіреберіс: қорған қабырғасының сыртында, жол деңгейінен төмен",
+   "ru": "Северо-восточный (Северный) въезд: снаружи крепостной стены, ниже уровня проезжей части",
+   "en": "North-east (North) entrance: outside the city wall, below the level of the roadway"
+  },
+  "who": "Елеуов М., Калиев С., Акымбек Е. (Туранская археологическая экспедиция, МКТУ им. Х.А. Ясави)",
+  "kept": {
+   "kk": "Орнында; қорық-музей деректері бойынша көпір қазылып, қалпына келтірілген (AS)",
+   "ru": "На месте; по данным музея-заповедника, мост раскопан и восстановлен (AS)",
+   "en": "In place; according to the museum-reserve, the bridge was excavated and restored (AS)"
+  },
+  "source": "R06g",
+  "page": "веб-версия, без страниц; толкование «мост» — AS и Смагулов, Лушпенко, Ержигитова 2011 (в папке нет)",
+  "report_url": "https://archaeology.kz/ru/expeditions/804-raskopki-2006-goda-na-severo-vostochnom-vezde-srednevekovogo-gorodisha-sauran",
+  "report_caption": "На странице archaeology.kz — только текст и заставка; рисунки печатного отчёта онлайн не опубликованы.",
+  "photo": {
+   "file": "photos/finds/bridge.jpg",
+   "author": "Man77",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sawran,_Kazakhstan_02.jpg",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Sawran%2C_Kazakhstan_02.jpg/960px-Sawran%2C_Kazakhstan_02.jpg",
+   "is_context": true,
+   "caption": {
+    "kk": "Қақпа жанындағы ор: ағаш жақтаулы кірпіш бағаналар (2017). Өткелдің қазіргі қалпына келтірілуі болуы мүмкін; Commons жазбасында нысан аталмаған.",
+    "ru": "Ров у ворот: кирпичные столбики с деревянными перилами (2017). Вероятно, современное восстановление переправы; в подписи на Commons объект не назван.",
+    "en": "The moat by the gate: brick posts with wooden rails (2017). Probably the modern restoration of the crossing; the Commons caption does not name it."
+   }
+  },
+  "fact": {
+   "kk": "Жол деңгейінен төмен, қабырға түбінен ені 3,85 м күйдірілген кірпіштен П-пішінді қалау табылған. Оның ор үстіндегі көпір тірегі екені — түсіндірме; есепте «көпір» сөзі жоқ.",
+   "ru": "Ниже уровня проезда у стены нашли П-образную кладку из жжёного кирпича шириной 3,85 м. Что это устой моста через ров, — толкование; в отчёте слова «мост» нет.",
+   "en": "Below the roadway by the wall, a U-shaped baked-brick structure 3.85 m wide was found. That it is a bridge abutment over the moat is an interpretation; the report never says 'bridge'."
+  },
+  "replace_with": {
+   "id": "gate_pivot",
+   "name": {
+    "kk": "Қақпа топсасының тасы",
+    "ru": "Подпятник ворот",
+    "en": "Gate pivot stone"
+   },
+   "year": "2005",
+   "year_note": {
+    "kk": "2005 жылғы қыркүйек–қараша",
+    "ru": "сентябрь–ноябрь 2005 г.",
+    "en": "September–November 2005"
+   },
+   "where": {
+    "kk": "Солтүстік-шығыс кіреберіс, соңғы кезеңнің қақпасы: қақпа діңгектерінің астында, қабырға табанынан 16–37 см төмен",
+    "ru": "Северо-восточный въезд, ворота последнего периода: под стойками ворот, на 16–37 см ниже основания стен",
+    "en": "North-east entrance, gate of the last period: under the gate posts, 16–37 cm below the base of the walls"
+   },
+   "who": "Елеуов М.Е., Калиев С.К., Акымбек Е.Ш. (Центр археологии МКТУ им. Х.А. Ясави)",
+   "kept": null,
+   "source": "R05g",
+   "page": "веб-версия; печатн.: Отчёт… 2005, с. 257",
+   "also": [
+    "R06g: подпятники внешних ворот из песчаника, гнёзда Ø 12–18 см"
+   ],
+   "report_url": "https://archaeology.kz/ru/expeditions/685-raskop-na-severo-vostochnom-vezde-srednevekovogo-gorodisha-sauran",
+   "report_caption": "На странице archaeology.kz — только текст и заставка; рисунки печатного отчёта онлайн не опубликованы.",
+   "photo": null,
+   "fact": {
+    "kk": "Қақпа діңгектерінің астында жақтау осіне арналған диаметрі 14 см ұясы бар өңделген тастар жатқан. Олар ұзындығы шамамен 1,1 м бір құлпытастың сынықтары болып шықты.",
+    "ru": "Под стойками ворот лежали тёсаные камни с гнёздами Ø 14 см для оси створок. Оказалось, это обломки одного надгробия длиной около 1,1 м.",
+    "en": "Under the gate posts lay dressed stones with 14 cm sockets for the door pivots. They turned out to be pieces of one gravestone about 1.1 m long."
+   }
+  }
+ },
+ "earring": {
+  "year": null,
+  "year_note": {
+   "kk": "музей қорына 2000 жылы түскен; табылған жылы мен қазбасы көрсетілмеген",
+   "ru": "поступила в фонд музея в 2000 г.; год и раскоп находки не указаны",
+   "en": "entered the museum collection in 2000; year and excavation unit not stated"
+  },
+  "where": {
+   "kk": "Сауран қалашығы (қазба көрсетілмеген)",
+   "ru": "Городище Сауран (раскоп не указан)",
+   "en": "Sauran site (excavation unit not stated)"
+  },
+  "who": null,
+  "kept": {
+   "kk": "«Әзірет Сұлтан» ұлттық тарихи-мәдени қорық-музейінің қоры, Түркістан",
+   "ru": "Фонд Национального историко-культурного музея-заповедника «Әзірет Сұлтан», Туркестан",
+   "en": "Collection of the Azret Sultan National Historical and Cultural Museum-Reserve, Turkestan"
+  },
+  "source": "ASM",
+  "page": "веб-страница «Серьги, XIII–XV вв.», 25.11.2022",
+  "report_url": "https://azretsultan.kz/rus/sergi-hiii-hv-vv/",
+  "report_caption": "Фото экспоната на странице музея",
+  "photo": null,
+  "fact": {
+   "kk": "Сұрақ белгісі пішінді сырға, биіктігі 3 см, салмағы 1,11 г, XIII–XV ғғ. Мұндай сырғаларды «қыпшақ сырғалары» деп атайды және көшпелі қыпшақтармен байланыстырады.",
+   "ru": "Серьга в форме вопросительного знака, высота 3 см, вес 1,11 г, XIII–XV вв. Такие серьги называют «кипчакскими» и связывают с кочевниками-кипчаками.",
+   "en": "A question-mark-shaped earring, 3 cm tall, 1.11 g, 13th–15th c. This type is called 'Kipchak' and is linked to the nomadic Kipchaks."
+  }
+ },
+ "gate_pivot": {
+  "year": "2005",
+  "year_note": {
+   "kk": "2005 жылғы қыркүйек–қараша",
+   "ru": "сентябрь–ноябрь 2005 г.",
+   "en": "September–November 2005"
+  },
+  "where": {
+   "kk": "Солтүстік-шығыс кіреберіс, соңғы кезеңнің қақпасы: қақпа діңгектерінің астында, қабырға табанынан 16–37 см төмен",
+   "ru": "Северо-восточный въезд, ворота последнего периода: под стойками ворот, на 16–37 см ниже основания стен",
+   "en": "North-east entrance, gate of the last period: under the gate posts, 16–37 cm below the base of the walls"
+  },
+  "who": "Елеуов М.Е., Калиев С.К., Акымбек Е.Ш. (Центр археологии МКТУ им. Х.А. Ясави)",
+  "kept": null,
+  "source": "R05g",
+  "page": "веб-версия; печатн.: Отчёт… 2005, с. 257",
+  "also": [
+   "R06g: подпятники внешних ворот из песчаника, гнёзда Ø 12–18 см"
+  ],
+  "report_url": "https://archaeology.kz/ru/expeditions/685-raskop-na-severo-vostochnom-vezde-srednevekovogo-gorodisha-sauran",
+  "report_caption": "На странице archaeology.kz — только текст и заставка; рисунки печатного отчёта онлайн не опубликованы.",
+  "photo": {
+   "file": "photos/finds/bridge.jpg",
+   "author": "Man77",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sawran,_Kazakhstan_02.jpg",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Sawran%2C_Kazakhstan_02.jpg/960px-Sawran%2C_Kazakhstan_02.jpg",
+   "is_context": true,
+   "caption": {
+    "kk": "Солтүстік-шығыс қақпа бүгін: ор, кірпіш діңгектер, артта мұнара. Бұл табылған заттың өзі емес.",
+    "ru": "Северо-восточные ворота сегодня: ров, кирпичные столбы, за ними башня. Это не сама находка.",
+    "en": "The north-east gate today: moat, brick posts, a tower behind. This is not the find itself."
+   }
+  },
+  "fact": {
+   "kk": "Қақпа діңгектерінің астында жақтау осіне арналған диаметрі 14 см ұясы бар өңделген тастар жатқан. Олар ұзындығы шамамен 1,1 м бір құлпытастың сынықтары болып шықты.",
+   "ru": "Под стойками ворот лежали тёсаные камни с гнёздами Ø 14 см для оси створок. Оказалось, это обломки одного надгробия длиной около 1,1 м.",
+   "en": "Under the gate posts lay dressed stones with 14 cm sockets for the door pivots. They turned out to be pieces of one gravestone about 1.1 m long."
+  }
+ }
+}
