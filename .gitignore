@@ -1,0 +1,35 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+__pycache__/
+
+# сторонние публикации и скачанные страницы — защищены авторским правом, в репозиторий не кладём
+sources/**/*.pdf
+sources/**/*.html
+sources/**/*.htm
+sources/**/*.txt
+sources/**/*.png
+sources/**/*.jpg
+
+# исходники сторонних ассетов, рендеры, рабочие отзывы
+assets_src/
+blender/renders/
+blender/tex_out/
+blender/*_src.glb
+review/
+PROJECT_CONTEXT.md
+tools/bench_out*_prev.json
+tools/bench_log*.txt
+
+# материалы заявки (видео большое — ссылка в README)
+submission/*.mp4
+submission/img/
+submission/FORM_ANSWERS.md
+submission/_*.html
+
+# материалы заявки и отладочные скрипты с локальными путями — не публикуем
+submission/deck.html
+submission/*.pdf
+blender/kprobe.py
+blender/test.py

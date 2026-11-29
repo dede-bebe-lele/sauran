@@ -1,0 +1,362 @@
+{
+ "score": "36/36",
+ "results": [
+  {
+   "lang": "ru",
+   "claim": "Медресе в Сауране достроено в 1515 году",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "16.5",
+   "explain": "Документальное свидетельство [1] прямо утверждает, что медресе было достроено в 1515 году по данным Васифи. Археологические данные [2] и [3] подтверждают существование медресе с соответствующими размерами и конструкцией, что согласуется с историческими данными.",
+   "evidence": "По Васифи, медресе достроено в 1515 г.; минареты рухнули в 1867 и 1878 гг."
+  },
+  {
+   "lang": "kk",
+   "claim": "Сауран медресесі 1515 жылы салынып бітті",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "13.1",
+   "explain": "Жазбаша дереккөздер Саурандағы медресенің 1515 жылы салынып біткенін растайды [1]. Археологиялық қазба жұмыстары да осы кезеңдегі құрылысқа тән өлшемдер мен материалдарды көрсетіп, бұл деректі нақтылайды [4][5][7][8].",
+   "evidence": "Уасыфи бойынша медресе 1515 жылы салынып біткен; мұнаралар 1867 және 1878 жылдары құлаған."
+  },
+  {
+   "lang": "en",
+   "claim": "The Sauran madrasa was completed in 1515",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "12.8",
+   "explain": "The written source by Vasifi explicitly states that the madrasa was completed in 1515 [1]. This date is further supported by the context of the excavated remains associated with the madrasa [5, 7, 8].",
+   "evidence": "According to Vasifi the madrasa was completed in 1515; the minarets collapsed in 1867 and 1878."
+  },
+  {
+   "lang": "ru",
+   "claim": "Медресе построено в 1915 году",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "13.3",
+   "explain": "Не подтверждается. Раскопки (Смагулов Е.А. Застройка центральной площади города Сауран XIV–XVI вв. // Поволжская археология. 2016. № 2 (16). С. 93–119., с. 102–103): «Вскрыто 51×40 м; двор 11,5×14,8 м; не менее 18 худжр (3,0×3,2 м).» Раскопки (Смагулов Е.А. Застройка центральной площади города Сауран XIV–XVI вв. // Поволжская археология. 2016. № 2 (16). С. 93–119., с. 102, рис. 7): «Портал покрыт «ковром» полихромных глазурованных облицовок.»",
+   "evidence": "Вскрыто 51×40 м; двор 11,5×14,8 м; не менее 18 худжр (3,0×3,2 м)."
+  },
+  {
+   "lang": "kk",
+   "claim": "Медресе 1915 жылы салынған",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "11.4",
+   "explain": "Жазба деректер бойынша медресе 1515 жылы салынып біткен, ал 1915 жылы салынған деген мәлімет шындыққа жанаспайды [1]. Қазба жұмыстары құрылыстың аяқталған жылын жазба деректен белгілі екенін көрсетеді, бұл 1915 жыл емес [3].",
+   "evidence": "Уасыфи бойынша медресе 1515 жылы салынып біткен; мұнаралар 1867 және 1878 жылдары құлаған."
+  },
+  {
+   "lang": "en",
+   "claim": "The madrasa was built in 1915",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "9.0",
+   "explain": "The evidence states the madrasa was completed in 1515, not 1915. [2] claims the structure was finished in 1515, directly contradicting the claim of a 1915 construction date.",
+   "evidence": "The portal was covered with a 'carpet' of polychrome glazed tiles."
+  },
+  {
+   "lang": "ru",
+   "claim": "Минареты медресе были высотой 50 метров",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "15.2",
+   "explain": "Не подтверждается. Письменный источник (Васифи Зайн ад-дин. Бадаи ал-вакаи / пер. А.Н. Болдырева. 1957 (цит. по: Смагулов 2016, с. 110)., с. 160–161): «По Васифи, медресе достроено в 1515 г.; минареты рухнули в 1867 и 1878 гг.» Письменный источник (Лерх П.И. Археологическая поездка в Туркестанский край в 1867 г. СПб., 1870. С. 12–15 (цит. по: Смагулов 2008)., с. 12–15): «В 1867 г. Лерх видел «башню в 7 саженей» (~15 м); отсюда 15 м в модели. Что это минарет — гипотеза.»",
+   "evidence": "По Васифи, медресе достроено в 1515 г.; минареты рухнули в 1867 и 1878 гг."
+  },
+  {
+   "lang": "kk",
+   "claim": "Медресе мұнараларының биіктігі 50 метр болған",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "15.9",
+   "explain": "Құжаттарда медресенің мұнарасы туралы ешқандай мәлімет жоқ, тек оның іргетасының еденнен 3 метр төмен орналасқаны және діңгегінің диаметрі 3,3 метр екені айтылған [4]. Сондай-ақ, портал мен күмбездің биіктігі туралы тек болжамдар ғана бар, нақты 50 метр деген дерек кездеспейді [1][3][6].",
+   "evidence": "Порталдың жоғарғы бөлігі (болжам). Биіктігі жарияланбаған. Медресе: «айван үстінде биік арка болған деп болжауға болады» (с. 111). Хана: «аласа портал, кең айва"
+  },
+  {
+   "lang": "en",
+   "claim": "The madrasa minarets were 50 metres tall",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "11.4",
+   "explain": "The evidence states that a minaret was approximately 15 meters tall, not 50 meters, and notes that the claim of it being a minaret is a hypothesis. Specifically, written sources mention a 'tower of 7 sazhen' (~15 m), which contradicts the claim of 50 meters.",
+   "evidence": "In 1867 Lerkh saw a 'tower of 7 sazhen' (~15 m); the model uses 15 m. That it was a minaret is a hypothesis."
+  },
+  {
+   "lang": "ru",
+   "claim": "Двор пятничной мечети имел размер 15,3 на 17,8 м",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "13.3",
+   "explain": "Раскопки подтверждают, что размер двора пятничной мечети составлял 15,3×17,8 м, как указано в документах [1] и [6]. Эти данные прямо соответствуют утверждению о размерах двора.",
+   "evidence": "Размер 31×34 м, двор 15,3×17,8 м; стены толщиной 1,4 м на пахсовой платформе."
+  },
+  {
+   "lang": "kk",
+   "claim": "Жұма мешітінің ауласы 15,3 × 17,8 м болған",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "10.4",
+   "explain": "Расталды. Қазба (Смагулов Е.А. Застройка центральной площади города Сауран XIV–XVI вв. // Поволжская археология. 2016. № 2 (16). С. 93–119., с. 103): «Қасбеттегі арка-тауашаларда дүкендер болған.» Қазба (Смагулов Е.А. Застройка центральной площади города Сауран XIV–XVI вв. // Поволжская археология. 2016. № 2 (16). С. 93–119., с. 96–99): «Өлшемі 31×34 м, аула 15,3×17,8 м; қабырға қалыңдығы 1,4 м, пахса платформасында.»",
+   "evidence": "Қасбеттегі арка-тауашаларда дүкендер болған."
+  },
+  {
+   "lang": "en",
+   "claim": "The Friday mosque courtyard measured 15.3 by 17.8 m",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "11.1",
+   "explain": "The evidence explicitly states that the Friday Mosque courtyard measured 15.3×17.8 m [1]. This directly confirms the claim regarding the dimensions of the courtyard.",
+   "evidence": "31×34 m, courtyard 15.3×17.8 m; walls 1.4 m thick on a rammed-earth platform."
+  },
+  {
+   "lang": "ru",
+   "claim": "Под полом мечети нашли клад медных монет",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "12.9",
+   "explain": "Доказательством служит найденный клад из 12 узелков медных монет XVI века под кирпичным полом мечети [1]. Это подтверждает, что под полом мечети действительно был обнаружен клад медных монет.",
+   "evidence": "Клад под полом. 12 узелков. Медные монеты. Под кирпичным полом в восточной части центрального купольного (михрабного) зала мечети найден клад: 12 узелков медных"
+  },
+  {
+   "lang": "kk",
+   "claim": "Мешіт еденінің астынан мыс тиындар қазынасы табылған",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "13.7",
+   "explain": "Дәлелдеме [1] мешіттің орталық күмбезді залының шығыс бөлігінде кірпіш еден астындағы шұңқырдан XVI ғ. мыс теңгелерінің 12 түйіні табылғанын растайды. Бұл ақпарат мешіт еденінің астынан мыс тиындар қазынасы табылған деген мәлімдемені толық дәлелдейді.",
+   "evidence": "Еден астындағы қазына. 12 түйін. Мыс теңгелер. Мешіттің орталық күмбезді (михраб) залының шығыс бөлігінде, кірпіш еден астындағы шұңқырдан XVI ғ. мыс теңгелерін"
+  },
+  {
+   "lang": "en",
+   "claim": "A hoard of copper coins was found under the mosque floor",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "12.4",
+   "explain": "Evidence [1] explicitly states that a hoard of 12 bundles of 16th-century copper coins was found in a pit under the brick floor of the mosque's central domed hall. This directly supports the claim that a hoard of copper coins was found under the mosque floor.",
+   "evidence": "Hoard under the floor. 12 bundles. Copper coins. A hoard of 12 bundles of 16th-century copper coins was found in a pit under the brick floor in the east part of"
+  },
+  {
+   "lang": "ru",
+   "claim": "В Сауране был большой караван-сарай",
+   "expected": "unproven",
+   "got": "unproven",
+   "ok": true,
+   "sec": "14.4",
+   "explain": "Не доказано. Гипотеза (Смагулов Е.А. Застройка центральной площади города Сауран XIV–XVI вв. // Поволжская археология. 2016. № 2 (16). С. 93–119., с. 103): «Караван-сарай раскопками не найден — это лишь гипотеза. На фасаде ханаки были лавки.»",
+   "evidence": "Караван-сарай раскопками не найден — это лишь гипотеза. На фасаде ханаки были лавки."
+  },
+  {
+   "lang": "kk",
+   "claim": "Сауранда үлкен керуен сарай болған",
+   "expected": "unproven",
+   "got": "unproven",
+   "ok": true,
+   "sec": "15.6",
+   "explain": "Жазба деректерде Сауранның қазақтарға кіруіне кедергі болған терең оры мен қабырғалары сипатталғанымен, керуен сарайдың болуы туралы нақты дерек жоқ [2, 8]. Қазба жұмыстары мен болжамдарда керуен сарай табылғаны немесе расталғаны айтылмайды, тек оның қазбада табылмағаны және бұл тек болжам ғана екені көрсетілген [1, 7].",
+   "evidence": "Керуен-сарай қазбада табылмаған — бар болғаны болжам ғана. Хана қасбетінде дүкендер болған."
+  },
+  {
+   "lang": "en",
+   "claim": "Sauran had a large caravanserai",
+   "expected": "unproven",
+   "got": "unproven",
+   "ok": true,
+   "sec": "10.4",
+   "explain": "The evidence states that no caravanserai has been excavated and that its existence is only a hypothesis [1]. While the claim suggests a large caravanserai existed, the provided text explicitly notes the absence of excavation findings and labels the structure as hypothetical rather than confirmed.",
+   "evidence": "No caravanserai has been excavated — it is only a hypothesis. There were shops on the khanaka façade."
+  },
+  {
+   "lang": "ru",
+   "claim": "У Саурана XVI века было семь стен",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "12.6",
+   "explain": "Документальные источники указывают, что «семь стен» относятся к домонгольскому Саурану (Каратобе), а не к городу XVI века [1][2]. Археологические данные подтверждают наличие только одной крепостной стены с семью башнями, а не семи стен [5].",
+   "evidence": "«Семь стен» у Макдиси относятся к домонгольскому Саурану (Каратобе), а не к городу XVI века."
+  },
+  {
+   "lang": "kk",
+   "claim": "XVI ғасырдағы Сауранның жеті қабырғасы болған",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "17.0",
+   "explain": "Дәлелдемелерде Мақдисидің «жеті қабырғасы» моңғолға дейінгі Сауранға (Қаратөбе) қатысты екені және XVI ғасырдағы қалаға емес екені тікелей айтылған [1, 2, 7, 8]. Сонымен қатар, Рұзбиханның 1509 жылғы еңбегінде Сауранның биіктігі мен оры сипатталғанымен, «жеті қабырға» туралы нақты мәлімет XVI ғасырдағы қалаға қатысты емес [6].",
+   "evidence": "Мақдисидің «жеті қабырғасы» моңғолға дейінгі Сауранға (Қаратөбе) қатысты — XVI ғасырдағы қалаға емес."
+  },
+  {
+   "lang": "en",
+   "claim": "16th-century Sauran had seven walls",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "11.7",
+   "explain": "The evidence states that Al-Maqdisi's 'seven walls' refer to pre-Mongol Sauran (Karatobe), not the 16th-century city [1][2]. Excavations of the 16th-century city reveal only 7 towers, not seven walls [5].",
+   "evidence": "Al-Maqdisi's 'seven walls' refer to pre-Mongol Sauran (Karatobe), not to the 16th-century city."
+  },
+  {
+   "lang": "ru",
+   "claim": "Кяриз Саурана — подземные туннели",
+   "expected": "disputed",
+   "got": "disputed",
+   "ok": true,
+   "sec": "17.2",
+   "explain": "Учёные расходятся в определении кяриза: Смагулов считает это подземными галереями, тогда как Sala и Deom не нашли туннелей в 10+ раскопанных колодцах [1]. Хотя кяриз Саурана собирал подземные воды, отсутствие найденных галерей в раскопках ставит под сомнение утверждение о наличии подземных туннелей [2][3].",
+   "evidence": "Учёные расходятся: Смагулов — кяриз это подземные галереи (туннели); Sala и Deom — в 10+ раскопанных колодцах галерей (туннелей) нет."
+  },
+  {
+   "lang": "kk",
+   "claim": "Сауран кәрізі — жер асты туннельдері",
+   "expected": "disputed",
+   "got": "disputed",
+   "ok": true,
+   "sec": "11.6",
+   "explain": "Ғалымдар дауласады. Болжам (Смагулов Е.А. Средневековый археологический комплекс Сауран в Южном Казахстане // Transoxiana. 2008. № 13.): «Ғалымдар келіспейді: Смағұлов — кәріз жер асты галереялары (туннельдер); Sala мен Deom — қазылған 10-нан астам құдықта галерея (туннель) жоқ.» Қазба (Sala R., Deom J.-M. The 261 Karez of the Sauran Region (Middle Syrdarya) // Transoxiana. 2008. № 13., §4.2): «Кәріз құдығы. Аузы 0,8–1 м; үйінді Ø6 м; тереңдігі 3–4 м; аралығы ~15 м. Балшық үйінді; 20%-ы кірпішпен қапталған. Жер асты суын жинаған»",
+   "evidence": "Ғалымдар келіспейді: Смағұлов — кәріз жер асты галереялары (туннельдер); Sala мен Deom — қазылған 10-нан астам құдықта галерея (туннель) жоқ."
+  },
+  {
+   "lang": "en",
+   "claim": "The Sauran karez were underground tunnels",
+   "expected": "disputed",
+   "got": "disputed",
+   "ok": true,
+   "sec": "12.9",
+   "explain": "The claim is disputed because while one scholar (Smagulov) hypothesizes the karez were underground tunnels, another (Sala and Deom) explicitly states there was no gallery or tunnel in the 10+ excavated wells. Additionally, the presence of an ox-driven chigir is described only as a hypothesis, not a confirmed fact.",
+   "evidence": "Scholars disagree: Smagulov — the karez were underground galleries (tunnels); Sala and Deom — no gallery (tunnel) in 10+ excavated wells."
+  },
+  {
+   "lang": "ru",
+   "claim": "Площадь Регистан была около 100 на 50 метров",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "16.5",
+   "explain": "Документальные и раскопочные данные подтверждают размеры площади Регистан. В источнике [1] прямо говорится, что Центральная площадь (Регистан) имеет размеры около 100 × 50 м, а в [2] это подтверждается как гипотеза на основе раскопок: Площадь Регистан ≈100 × 50 м.",
+   "evidence": "Центральная площадь (Регистан) около 100 × 50 м, вымощена жжёным кирпичом. От ворот до площади 200 м; улица шириной до 10 м, у площади 16–18 м."
+  },
+  {
+   "lang": "kk",
+   "claim": "Регистан алаңы шамамен 100 × 50 метр болған",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "13.9",
+   "explain": "Қазба жұмыстары нәтижесінде табылған деректерде Сауран қаласының орталық алаңы (Регистан) шамамен 100 × 50 метр болғанын тікелей растайды [1, 7, 8]. Бұл өлшемдер алаңның күйдірілген кірпішпен төселгенін сипаттайтын қазба материалдарына негізделген [1, 7].",
+   "evidence": "Орталық алаң (Регистан) шамамен 100 × 50 м, күйдірілген кірпішпен төселген. Қақпадан алаңға дейін 200 м; көше 10 м-ге дейін, алаң маңында 16–18 м."
+  },
+  {
+   "lang": "en",
+   "claim": "The Registan square was about 100 by 50 metres",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "12.9",
+   "explain": "The evidence directly states that the central square (Registan) is about 100 × 50 m, paved with baked brick [1, 7]. This dimension is also mentioned in the hypothesis regarding the market on the Registan [2, 8].",
+   "evidence": "The central square (Registan) is about 100 × 50 m, paved with baked brick. The gate is 200 m from the square; the street is up to 10 m wide, 16–18 m near the sq"
+  },
+  {
+   "lang": "ru",
+   "claim": "От ворот до площади было 2 километра",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "13.1",
+   "explain": "Доказательства опровергают утверждение, так как в источнике [1] прямо говорится, что расстояние от ворот до площади составляет 200 метров, а не 2 километра. Также в [1] упоминается, что площадь расположена примерно в 200 метрах от ворот, что подтверждает меньшую дистанцию.",
+   "evidence": "Центральная площадь (Регистан) около 100 × 50 м, вымощена жжёным кирпичом. От ворот до площади 200 м; улица шириной до 10 м, у площади 16–18 м."
+  },
+  {
+   "lang": "kk",
+   "claim": "Қақпадан алаңға дейін 2 шақырым болған",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "11.2",
+   "explain": "Дәлелдемелерде қақпадан алаңға дейінгі қашықтық 200 метр деп көрсетілген, бұл 2 шақырым деген мәлімдемені жоққа шығарады [1]. Жазбаша дереккөздерде де XVI ғасырдағы қалаға қатысты басқа мәліметтер берілген, бірақ қашықтық туралы қарама-қайшылық бар [6].",
+   "evidence": "Орталық алаң (Регистан) шамамен 100 × 50 м, күйдірілген кірпішпен төселген. Қақпадан алаңға дейін 200 м; көше 10 м-ге дейін, алаң маңында 16–18 м."
+  },
+  {
+   "lang": "en",
+   "claim": "It was 2 kilometres from the gate to the square",
+   "expected": "refuted",
+   "got": "refuted",
+   "ok": true,
+   "sec": "9.4",
+   "explain": "Not supported. «In 1509 Ruzbihan wrote that the city was enclosed by a high wall and an impregnable moat that 'prevents the Kazakhs from entering'. In his text Sauran is called 'Sabram'.»",
+   "evidence": "In 1509 Ruzbihan wrote that the city was enclosed by a high wall and an impregnable moat that 'prevents the Kazakhs from entering'. In his text Sauran is called"
+  },
+  {
+   "lang": "ru",
+   "claim": "Город в стенах занимал около 44 гектаров",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "12.8",
+   "explain": "Раскопки подтверждают, что город в стенах занимал площадь около 44 гектаров, как указано в источнике [1]. Внутренняя застройка располагалась внутри этих стен, а за ними находилась еще около 4 км² усадебной территории [2].",
+   "evidence": "Город в стенах овальный, ≈850 × 660 м, площадь около 44 гектаров (44 га); периметр стены ≈2360 м; 7 башен."
+  },
+  {
+   "lang": "kk",
+   "claim": "Қабырға ішіндегі қала шамамен 44 гектар болған",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "11.3",
+   "explain": "Расталды. Қазба («Әзірет Сұлтан» музей-қорығы. Сауран қалашығының сипаттамасы (azretsultan.kz, 2025) — анықтамалық дерек): «Қабырға ішіндегі қала сопақ пішінді, ≈850 × 660 м, ауданы шамамен 44 гектар (44 га); қабырғаның периметрі ≈2360 м; 7 мұнара.» Қазба («Әзірет Сұлтан» музей-қорығы. Сауран қалашығының сипаттамасы (azretsultan.kz, 2025) — анықтамалық дерек): «Город в стенах овальный, ≈850 × 660 м, площадь около 44 гектаров (44 га); периметр стены ≈2360 м; 7 башен.»",
+   "evidence": "Қабырға ішіндегі қала сопақ пішінді, ≈850 × 660 м, ауданы шамамен 44 гектар (44 га); қабырғаның периметрі ≈2360 м; 7 мұнара."
+  },
+  {
+   "lang": "en",
+   "claim": "The walled city covered about 44 hectares",
+   "expected": "confirmed",
+   "got": "confirmed",
+   "ok": true,
+   "sec": "10.9",
+   "explain": "The evidence explicitly states that the walled city covers about 44 hectares, with dimensions of approximately 850 × 660 m [1]. This confirms the claim directly as the evidence is an excavation result stating the same fact.",
+   "evidence": "The walled city is oval, ≈850 × 660 m, covering about 44 hectares (44 ha); wall perimeter ≈2,360 m; 7 towers."
+  },
+  {
+   "lang": "ru",
+   "claim": "В Сауране стояла статуя хана",
+   "expected": "nodata",
+   "got": "nodata",
+   "ok": true,
+   "sec": "13.6",
+   "explain": "Данных нет. В наших источниках об этом ничего не сказано."
+  },
+  {
+   "lang": "kk",
+   "claim": "Сауранда ханның мүсіні тұрған",
+   "expected": "nodata",
+   "got": "nodata",
+   "ok": true,
+   "sec": "10.0",
+   "explain": "Берілген дәлелдерде Сауран қаласының қабырғалары, мұнаралары, аулалары және тарихи атаулары туралы ақпарат бар, бірақ ханның мүсіні туралы ештеңе айтылмаған. Сондықтан бұл мәлімдеме дәлелденбейді немесе жоққа шығарылмайды, себебі деректерде оған қатысты ақпарат жоқ."
+  },
+  {
+   "lang": "en",
+   "claim": "There was a statue of the khan in Sauran",
+   "expected": "nodata",
+   "got": "nodata",
+   "ok": true,
+   "sec": "8.6",
+   "explain": "The provided evidence discusses caravanserais, gates, khanaqahs, workshops, and house roofs, but contains no mention of a statue of the khan. Since no evidence addresses the claim, the verdict is 'nodata'."
+  }
+ ]
+}
