@@ -31,7 +31,7 @@ const CREDITS = [
   ['glTF-Transform (meshopt + WebP compression)', 'MIT', 'https://github.com/donmccurdy/glTF-Transform/blob/main/LICENSE.md'],
   ['Blender 5.3 (modelling tool)', 'GPL', 'https://www.blender.org/about/license/'],
   ['In-game AI: ISSAI Qwen-3.5-9B-Kazakh, run offline via Ollama', 'see model card', 'https://huggingface.co/issai'],
-  ['Music: generative, written in code (src/music.js) — no AI music tool', 'own work', null],
+  ['Music: cozy generative music written in code (src/cozy.js, src/music.js) — no AI music tool, no recordings', 'own work', null],
   ['Development AI (5.3): Claude Code (Anthropic) — wrote code and Blender scripts, gathered facts from the project sources; OpenAI Codex CLI — read-only critic (3 reviews). Project idea, direction and final decisions — the author.', 'AI tools', null],
 ];
 export function About({ lang, ev, parts, onClose }) {

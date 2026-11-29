@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DEV = process.argv.includes('--dev');
 const PORT = Number(process.env.PORT || 5190);
+const HOST = process.env.HOST || '127.0.0.1'; // только этот компьютер; для доступа из сети: HOST=0.0.0.0
 const OLLAMA = process.env.OLLAMA_URL || 'http://127.0.0.1:11434';
 const MODEL = process.env.OLLAMA_MODEL || 'aldar-kk';
 const EV = path.join(ROOT, 'public', 'data', 'evidence.json');
@@ -163,7 +164,7 @@ async function api(req, res) {
 if (DEV) {
   const { createServer } = await import('vite');
   const vite = await createServer({ root: ROOT, server: { middlewareMode: true, hmr: { port: 24700 } }, appType: 'spa' });
-  http.createServer((req, res) => (req.url.startsWith('/api/') ? api(req, res) : vite.middlewares(req, res))).listen(PORT, () => console.log(`dev http://localhost:${PORT}`));
+  http.createServer((req, res) => (req.url.startsWith('/api/') ? api(req, res) : vite.middlewares(req, res))).listen(PORT, HOST, () => console.log(`dev http://localhost:${PORT}`));
 } else {
   const DIST = path.join(ROOT, 'dist');
   const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.glb': 'model/gltf-binary', '.woff2': 'font/woff2', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.pdf': 'application/pdf' };
@@ -172,5 +173,5 @@ if (DEV) {
     let f = path.join(DIST, decodeURIComponent(new URL(req.url, 'http://x').pathname));
     if (!f.startsWith(DIST) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) f = path.join(DIST, 'index.html');
     res.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res);
-  }).listen(PORT, () => console.log(`http://localhost:${PORT}`));
+  }).listen(PORT, HOST, () => console.log(`http://localhost:${PORT}`));
 }
