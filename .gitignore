@@ -33,3 +33,4 @@ submission/deck.html
 submission/*.pdf
 blender/kprobe.py
 blender/test.py
+submission/*.html
